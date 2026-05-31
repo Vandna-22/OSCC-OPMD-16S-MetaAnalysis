@@ -1,0 +1,391 @@
+Comparison,Study,Taxon,log2_Fold_Change,MWU_P_Value,Significance
+Healthy vs OPMD,Ju 2019,Actinobacteriota,0.6767720812071646,0.0734569050890506,ns
+Healthy vs OPMD,Ju 2019,Firmicutes,0.7845202414568597,0.0734569050890506,ns
+Healthy vs OPMD,Ju 2019,Spirochaetota,0.8847336918091625,0.10643752518215777,ns
+Healthy vs OPMD,Ju 2019,Verrucomicrobiota,1.0382755720892536,0.23158389198377805,ns
+Healthy vs OPMD,Ju 2019,Nitrospirota,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Patescibacteria,0.4290775749659403,0.08854263512068675,ns
+Healthy vs OPMD,Ju 2019,Desulfobacterota,0.446995597834147,0.17189571992733543,ns
+Healthy vs OPMD,Ju 2019,Methylomirabilota,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Campylobacterota,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Proteobacteria,-0.5172109376362731,0.1459050855234025,ns
+Healthy vs OPMD,Li 2019,Actinobacteriota,-0.08881347752581757,0.9117833748994989,ns
+Healthy vs OPMD,Li 2019,Firmicutes,0.024887097460687818,0.9914456031268768,ns
+Healthy vs OPMD,Li 2019,Spirochaetota,0.6563220568394297,0.08816963672919692,ns
+Healthy vs OPMD,Li 2019,Verrucomicrobiota,2.0673728421887323,0.6764707184678116,ns
+Healthy vs OPMD,Li 2019,Nitrospirota,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Patescibacteria,0.7592651259530011,0.04486122616867349,*
+Healthy vs OPMD,Li 2019,Desulfobacterota,0.45626149615972655,0.0662484294261355,ns
+Healthy vs OPMD,Li 2019,Methylomirabilota,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Campylobacterota,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Proteobacteria,-0.012644102927728999,0.516926684990952,ns
+Healthy vs OPMD,Li 2021,Actinobacteriota,-0.995326550199386,0.00012717242427278408,***
+Healthy vs OPMD,Li 2021,Firmicutes,-0.6128066147364225,3.065823088706288e-05,***
+Healthy vs OPMD,Li 2021,Spirochaetota,2.9614539621779126,6.588471481546292e-05,***
+Healthy vs OPMD,Li 2021,Verrucomicrobiota,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Nitrospirota,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Patescibacteria,2.3118655042999685,0.0038365139834001596,**
+Healthy vs OPMD,Li 2021,Desulfobacterota,3.7009678299781803,0.4349228228467672,ns
+Healthy vs OPMD,Li 2021,Methylomirabilota,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Campylobacterota,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Proteobacteria,0.048796685274640685,0.2893913059703208,ns
+Healthy vs OPMD,Yu 2020,Actinobacteriota,-0.30972148895776985,0.2374751893044208,ns
+Healthy vs OPMD,Yu 2020,Firmicutes,-0.07288791777531091,0.4134498777240816,ns
+Healthy vs OPMD,Yu 2020,Spirochaetota,1.7310951701840225,0.21306683988613417,ns
+Healthy vs OPMD,Yu 2020,Verrucomicrobiota,4.109365007944786,0.037361037024036196,*
+Healthy vs OPMD,Yu 2020,Nitrospirota,4.646579750341538,0.05601663135709454,ns
+Healthy vs OPMD,Yu 2020,Patescibacteria,-0.371102870672289,0.23624040442401828,ns
+Healthy vs OPMD,Yu 2020,Desulfobacterota,2.61737126599542,0.37949315486968993,ns
+Healthy vs OPMD,Yu 2020,Methylomirabilota,0.6851926512570813,0.8438437655676149,ns
+Healthy vs OPMD,Yu 2020,Campylobacterota,0.0,1.0,ns
+Healthy vs OPMD,Yu 2020,Proteobacteria,-0.1977283125249174,0.20330492675053213,ns
+Healthy vs OPMD,Wang 2020 (1),Actinobacteriota,16.541226745469682,0.0035290648476504908,**
+Healthy vs OPMD,Wang 2020 (1),Firmicutes,17.864644836648754,0.002167039693882358,**
+Healthy vs OPMD,Wang 2020 (1),Spirochaetota,12.79614352590025,0.30011934572744103,ns
+Healthy vs OPMD,Wang 2020 (1),Verrucomicrobiota,10.98344195540199,0.4586135419373286,ns
+Healthy vs OPMD,Wang 2020 (1),Nitrospirota,9.935568339541119,0.5718690505787971,ns
+Healthy vs OPMD,Wang 2020 (1),Patescibacteria,11.87796528726744,0.24160803207947879,ns
+Healthy vs OPMD,Wang 2020 (1),Desulfobacterota,9.276862860117715,0.7373156772164182,ns
+Healthy vs OPMD,Wang 2020 (1),Methylomirabilota,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (1),Campylobacterota,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (1),Proteobacteria,1.109848948874791,0.13059017812547913,ns
+Healthy vs OPMD,Wang 2020 (2),Actinobacteriota,0.4116552882220992,0.16520077791998178,ns
+Healthy vs OPMD,Wang 2020 (2),Firmicutes,0.3438999894899551,0.0275795426143506,*
+Healthy vs OPMD,Wang 2020 (2),Spirochaetota,0.7440063337539744,0.27227431124086054,ns
+Healthy vs OPMD,Wang 2020 (2),Verrucomicrobiota,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Nitrospirota,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Patescibacteria,-0.4944335374192022,0.765635425655339,ns
+Healthy vs OPMD,Wang 2020 (2),Desulfobacterota,-2.0750921518231364,0.7892945485623596,ns
+Healthy vs OPMD,Wang 2020 (2),Methylomirabilota,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Campylobacterota,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Proteobacteria,-0.04963042102933469,0.4376179570308162,ns
+Healthy vs OPMD,Herreros 2021,Actinobacteriota,1.2526161832228828,0.37096237096237095,ns
+Healthy vs OPMD,Herreros 2021,Firmicutes,-0.15954154566164125,0.6786546786546787,ns
+Healthy vs OPMD,Herreros 2021,Spirochaetota,-2.8890566230270878,0.25883077480566863,ns
+Healthy vs OPMD,Herreros 2021,Verrucomicrobiota,-2.691671043721546,0.022237695580128683,*
+Healthy vs OPMD,Herreros 2021,Nitrospirota,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Patescibacteria,-2.061089446691243,1.0,ns
+Healthy vs OPMD,Herreros 2021,Desulfobacterota,-2.675361326239529,0.5596831269875656,ns
+Healthy vs OPMD,Herreros 2021,Methylomirabilota,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Campylobacterota,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Proteobacteria,-0.5784149954947029,0.7678987678987679,ns
+Healthy vs OPMD,PRJDB12280,Actinobacteriota,0.15100152733122588,0.01387332719811854,*
+Healthy vs OPMD,PRJDB12280,Firmicutes,-0.1600618308116158,0.36335493397486185,ns
+Healthy vs OPMD,PRJDB12280,Spirochaetota,0.5524778097737224,0.02840686286533608,*
+Healthy vs OPMD,PRJDB12280,Verrucomicrobiota,0.0,1.0,ns
+Healthy vs OPMD,PRJDB12280,Nitrospirota,0.0,1.0,ns
+Healthy vs OPMD,PRJDB12280,Patescibacteria,-0.7550520853682711,0.30033644830990824,ns
+Healthy vs OPMD,PRJDB12280,Desulfobacterota,1.449431040719919,0.9246825145489964,ns
+Healthy vs OPMD,PRJDB12280,Methylomirabilota,0.0,1.0,ns
+Healthy vs OPMD,PRJDB12280,Campylobacterota,0.0,1.0,ns
+Healthy vs OPMD,PRJDB12280,Proteobacteria,0.07008237502151746,0.2540389228209621,ns
+Healthy vs OPMD,Herreros 2023,Actinobacteriota,1.2895046649208726,0.2840563783080522,ns
+Healthy vs OPMD,Herreros 2023,Firmicutes,0.8503873640943572,0.039098287529751405,*
+Healthy vs OPMD,Herreros 2023,Spirochaetota,-0.9458664506249569,0.1273723774086006,ns
+Healthy vs OPMD,Herreros 2023,Verrucomicrobiota,0.1556241680862184,0.5766146428029271,ns
+Healthy vs OPMD,Herreros 2023,Nitrospirota,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2023,Patescibacteria,-2.045692844475317,0.2577172172029327,ns
+Healthy vs OPMD,Herreros 2023,Desulfobacterota,-6.009798325384888,0.07996459125397237,ns
+Healthy vs OPMD,Herreros 2023,Methylomirabilota,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2023,Campylobacterota,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2023,Proteobacteria,-0.15006804689929262,0.5255486351086729,ns
+Healthy vs OPMD,Chen 2021,Actinobacteriota,0.4448413313453786,0.6625205835400576,ns
+Healthy vs OPMD,Chen 2021,Firmicutes,0.04163311605082515,0.6625205835400576,ns
+Healthy vs OPMD,Chen 2021,Spirochaetota,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Verrucomicrobiota,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Nitrospirota,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Patescibacteria,-0.116405374496675,0.7083389862374708,ns
+Healthy vs OPMD,Chen 2021,Desulfobacterota,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Methylomirabilota,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Campylobacterota,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Proteobacteria,-1.0510955208964117,0.20017363317536374,ns
+Healthy vs OSCC,Zhang,Fusobacteriota,1.2199644763607163,6.016952512682025e-06,***
+Healthy vs OSCC,Zhang,Bacteroidota,0.6553106186970875,9.680833049114399e-05,***
+Healthy vs OSCC,Zhang,Patescibacteria,-0.7737291319030755,0.15587969926254175,ns
+Healthy vs OSCC,Zhang,Synergistota,1.563512378472895,0.655233672045517,ns
+Healthy vs OSCC,Zhang,Gemmatimonadota,0.0,1.0,ns
+Healthy vs OSCC,Zhang,Acidobacteriota,0.0,1.0,ns
+Healthy vs OSCC,Zhang,Chloroflexi,0.0,1.0,ns
+Healthy vs OSCC,Zhang,Desulfobacterota,0.0,1.0,ns
+Healthy vs OSCC,Zhang,Actinobacteriota,-1.8289115511186727,7.551605464884728e-07,***
+Healthy vs OSCC,Zhang,Cyanobacteria,-4.552518512443302,0.5200599463480883,ns
+Healthy vs OSCC,"Oyeyemi et al.,",Fusobacteriota,0.03511124626256981,0.7336336437678685,ns
+Healthy vs OSCC,"Oyeyemi et al.,",Bacteroidota,0.25410978283855756,0.6231762238821174,ns
+Healthy vs OSCC,"Oyeyemi et al.,",Patescibacteria,0.01967431119212294,0.4256100315999112,ns
+Healthy vs OSCC,"Oyeyemi et al.,",Synergistota,-7.314078751036672,0.04033146358706222,*
+Healthy vs OSCC,"Oyeyemi et al.,",Gemmatimonadota,0.0,1.0,ns
+Healthy vs OSCC,"Oyeyemi et al.,",Acidobacteriota,0.0,1.0,ns
+Healthy vs OSCC,"Oyeyemi et al.,",Chloroflexi,-4.46757062491956,0.23426628444669173,ns
+Healthy vs OSCC,"Oyeyemi et al.,",Desulfobacterota,-7.725835719237141,0.07787247147704081,ns
+Healthy vs OSCC,"Oyeyemi et al.,",Actinobacteriota,-0.41145594714020867,0.5707503880581739,ns
+Healthy vs OSCC,"Oyeyemi et al.,",Cyanobacteria,-11.248739272848868,0.014719014757345649,*
+Healthy vs OSCC,Perera,Fusobacteriota,0.8659772441674743,0.15422479778273648,ns
+Healthy vs OSCC,Perera,Bacteroidota,1.4859131808129848,0.003380318298567852,**
+Healthy vs OSCC,Perera,Patescibacteria,-1.1833105553082854,0.10916974738651126,ns
+Healthy vs OSCC,Perera,Synergistota,-2.7370582404497474,0.6580246340157541,ns
+Healthy vs OSCC,Perera,Gemmatimonadota,-8.625542970277932,0.3168900548229616,ns
+Healthy vs OSCC,Perera,Acidobacteriota,-9.30945793642524,0.14422910574862405,ns
+Healthy vs OSCC,Perera,Chloroflexi,-8.69475368229026,0.14422910574862405,ns
+Healthy vs OSCC,Perera,Desulfobacterota,0.0,1.0,ns
+Healthy vs OSCC,Perera,Actinobacteriota,-1.2584328000574705,0.0064177016704179985,**
+Healthy vs OSCC,Perera,Cyanobacteria,-10.48636495675765,0.06879695981848842,ns
+Healthy vs OSCC,Srivastava,Fusobacteriota,0.969518672252249,0.0043201840403311225,**
+Healthy vs OSCC,Srivastava,Bacteroidota,0.4194227221341665,0.022269911309813137,*
+Healthy vs OSCC,Srivastava,Patescibacteria,1.1428564666678576,0.22869435423745565,ns
+Healthy vs OSCC,Srivastava,Synergistota,0.7924652292588054,0.8736480912255864,ns
+Healthy vs OSCC,Srivastava,Gemmatimonadota,0.0,1.0,ns
+Healthy vs OSCC,Srivastava,Acidobacteriota,0.0,1.0,ns
+Healthy vs OSCC,Srivastava,Chloroflexi,0.0,1.0,ns
+Healthy vs OSCC,Srivastava,Desulfobacterota,3.6530006724609447,0.22454918092056986,ns
+Healthy vs OSCC,Srivastava,Actinobacteriota,-0.22132339883240437,0.05651653736796189,ns
+Healthy vs OSCC,Srivastava,Cyanobacteria,-0.23854953651078578,0.6246732914297296,ns
+Healthy vs OSCC,Al-Hebshi,Fusobacteriota,0.9240994762704936,0.06786818721248442,ns
+Healthy vs OSCC,Al-Hebshi,Bacteroidota,0.06984483098569529,0.6553614390103917,ns
+Healthy vs OSCC,Al-Hebshi,Patescibacteria,-0.4467494617319146,0.32074270052724196,ns
+Healthy vs OSCC,Al-Hebshi,Synergistota,1.9939499409518247,0.34588642897717436,ns
+Healthy vs OSCC,Al-Hebshi,Gemmatimonadota,0.0,1.0,ns
+Healthy vs OSCC,Al-Hebshi,Acidobacteriota,0.0,1.0,ns
+Healthy vs OSCC,Al-Hebshi,Chloroflexi,0.0,1.0,ns
+Healthy vs OSCC,Al-Hebshi,Desulfobacterota,1.1126364234336472,0.58137946463042,ns
+Healthy vs OSCC,Al-Hebshi,Actinobacteriota,-2.035481230789495,0.0006219975867469958,***
+Healthy vs OSCC,Al-Hebshi,Cyanobacteria,-1.67419493759863,0.3236038354557639,ns
+Healthy vs OSCC,Sawant,Fusobacteriota,-0.0871178956883878,0.45922278765742675,ns
+Healthy vs OSCC,Sawant,Bacteroidota,0.22173032222706962,0.21627276192970935,ns
+Healthy vs OSCC,Sawant,Patescibacteria,0.0,1.0,ns
+Healthy vs OSCC,Sawant,Synergistota,0.0,1.0,ns
+Healthy vs OSCC,Sawant,Gemmatimonadota,0.0,1.0,ns
+Healthy vs OSCC,Sawant,Acidobacteriota,0.0,1.0,ns
+Healthy vs OSCC,Sawant,Chloroflexi,0.0,1.0,ns
+Healthy vs OSCC,Sawant,Desulfobacterota,0.8534063406801313,0.9688331392014499,ns
+Healthy vs OSCC,Sawant,Actinobacteriota,-0.012306791485893597,0.8211805112443354,ns
+Healthy vs OSCC,Sawant,Cyanobacteria,0.43360775344712627,0.08282951862407484,ns
+Healthy vs OSCC,Zhou,Fusobacteriota,0.1343608191378799,0.6462372247917461,ns
+Healthy vs OSCC,Zhou,Bacteroidota,-0.12107963077310556,0.6687403925473538,ns
+Healthy vs OSCC,Zhou,Patescibacteria,0.0,1.0,ns
+Healthy vs OSCC,Zhou,Synergistota,0.8697221187737176,0.3760787311845939,ns
+Healthy vs OSCC,Zhou,Gemmatimonadota,0.0,1.0,ns
+Healthy vs OSCC,Zhou,Acidobacteriota,2.5423766515647834,0.3347612421684467,ns
+Healthy vs OSCC,Zhou,Chloroflexi,0.0,1.0,ns
+Healthy vs OSCC,Zhou,Desulfobacterota,0.0,1.0,ns
+Healthy vs OSCC,Zhou,Actinobacteriota,0.2546716089109169,0.9318031240409888,ns
+Healthy vs OSCC,Zhou,Cyanobacteria,1.56861277681908,0.9070498999111991,ns
+Healthy vs OSCC,Granato,Fusobacteriota,0.19084762222010454,0.5168109442813745,ns
+Healthy vs OSCC,Granato,Bacteroidota,0.2524078936321743,0.4641752047803388,ns
+Healthy vs OSCC,Granato,Patescibacteria,2.2681511612259873,0.2722627642927592,ns
+Healthy vs OSCC,Granato,Synergistota,9.139480099470708,0.127847839199107,ns
+Healthy vs OSCC,Granato,Gemmatimonadota,0.0,1.0,ns
+Healthy vs OSCC,Granato,Acidobacteriota,0.0,1.0,ns
+Healthy vs OSCC,Granato,Chloroflexi,0.0,1.0,ns
+Healthy vs OSCC,Granato,Desulfobacterota,0.0,1.0,ns
+Healthy vs OSCC,Granato,Actinobacteriota,-0.7631414244120259,0.015376770063503358,*
+Healthy vs OSCC,Granato,Cyanobacteria,0.0,1.0,ns
+Healthy vs OSCC,"Saxena et al., ",Fusobacteriota,0.8649229082741974,0.10806853753857197,ns
+Healthy vs OSCC,"Saxena et al., ",Bacteroidota,1.1962767677889163,3.356150452970175e-06,***
+Healthy vs OSCC,"Saxena et al., ",Patescibacteria,0.8557498694779628,0.30539410009830736,ns
+Healthy vs OSCC,"Saxena et al., ",Synergistota,-0.5224845610994726,0.2365081175760757,ns
+Healthy vs OSCC,"Saxena et al., ",Gemmatimonadota,0.0,1.0,ns
+Healthy vs OSCC,"Saxena et al., ",Acidobacteriota,0.0,1.0,ns
+Healthy vs OSCC,"Saxena et al., ",Chloroflexi,0.0,1.0,ns
+Healthy vs OSCC,"Saxena et al., ",Desulfobacterota,0.313822820825745,0.03092693674109964,*
+Healthy vs OSCC,"Saxena et al., ",Actinobacteriota,-0.5631988248501807,0.049221066534858304,*
+Healthy vs OSCC,"Saxena et al., ",Cyanobacteria,-6.859310953163083,6.8045178390437686e-06,***
+Healthy vs OSCC,PRJNA1203737,Fusobacteriota,0.3062305867767519,0.15019686081365483,ns
+Healthy vs OSCC,PRJNA1203737,Bacteroidota,0.1542198722653082,0.43589920073512256,ns
+Healthy vs OSCC,PRJNA1203737,Patescibacteria,0.3254439358763833,0.3444356547133417,ns
+Healthy vs OSCC,PRJNA1203737,Synergistota,0.0,1.0,ns
+Healthy vs OSCC,PRJNA1203737,Gemmatimonadota,2.6092548332782557,0.6283800316535922,ns
+Healthy vs OSCC,PRJNA1203737,Acidobacteriota,-0.9846480282048851,0.03071053678679014,*
+Healthy vs OSCC,PRJNA1203737,Chloroflexi,-0.5509433169914107,0.12442548495353735,ns
+Healthy vs OSCC,PRJNA1203737,Desulfobacterota,-0.26023209637273953,0.41999522560555724,ns
+Healthy vs OSCC,PRJNA1203737,Actinobacteriota,-1.5443544644772111,0.0028195613210794824,**
+Healthy vs OSCC,PRJNA1203737,Cyanobacteria,-1.1283233279468927,0.9154997143755556,ns
+Healthy vs OSCC,Herreros 2023,Fusobacteriota,1.0231163943214308,0.020626461030418267,*
+Healthy vs OSCC,Herreros 2023,Bacteroidota,0.29930838074342353,0.2908556336911423,ns
+Healthy vs OSCC,Herreros 2023,Patescibacteria,-0.18764375472188277,0.2561767215995997,ns
+Healthy vs OSCC,Herreros 2023,Synergistota,-3.1489290520423716,0.10403292950938384,ns
+Healthy vs OSCC,Herreros 2023,Gemmatimonadota,0.0,1.0,ns
+Healthy vs OSCC,Herreros 2023,Acidobacteriota,0.0,1.0,ns
+Healthy vs OSCC,Herreros 2023,Chloroflexi,0.0,1.0,ns
+Healthy vs OSCC,Herreros 2023,Desulfobacterota,-8.569791917317993,0.01015363043570254,*
+Healthy vs OSCC,Herreros 2023,Actinobacteriota,-1.9967965002144787,0.0037258142288374603,**
+Healthy vs OSCC,Herreros 2023,Cyanobacteria,3.1347479569432086,0.30885767832845556,ns
+Healthy vs OSCC,Chen 2021,Fusobacteriota,-0.24357467150800596,0.09000000183008804,ns
+Healthy vs OSCC,Chen 2021,Bacteroidota,0.08343507237992559,0.9402084494674184,ns
+Healthy vs OSCC,Chen 2021,Patescibacteria,-0.4707632750209831,0.1461687792391583,ns
+Healthy vs OSCC,Chen 2021,Synergistota,0.6490447418633883,0.41046955070727276,ns
+Healthy vs OSCC,Chen 2021,Gemmatimonadota,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Acidobacteriota,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Chloroflexi,4.282498251099204,0.10748353316928014,ns
+Healthy vs OSCC,Chen 2021,Desulfobacterota,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Actinobacteriota,-0.5951765084619719,0.591751733221758,ns
+Healthy vs OSCC,Chen 2021,Cyanobacteria,-0.987296951067673,0.35343424897602027,ns
+Healthy vs OSCC+OPMD,Ju 2019,Spirochaetota,0.8847336918091625,0.10643752518215777,ns
+Healthy vs OSCC+OPMD,Ju 2019,Fusobacteriota,0.6134201300763145,0.1491333109561401,ns
+Healthy vs OSCC+OPMD,Ju 2019,Firmicutes,0.7845202414568597,0.0734569050890506,ns
+Healthy vs OSCC+OPMD,Ju 2019,Bacteroidota,1.3507223251919176,0.0009499261953594466,***
+Healthy vs OSCC+OPMD,Ju 2019,Patescibacteria,0.4290775749659403,0.08854263512068675,ns
+Healthy vs OSCC+OPMD,Ju 2019,Actinobacteriota,0.6767720812071646,0.0734569050890506,ns
+Healthy vs OSCC+OPMD,Ju 2019,Proteobacteria,-0.5172109376362731,0.1459050855234025,ns
+Healthy vs OSCC+OPMD,Li 2019,Spirochaetota,0.6563220568394297,0.08816963672919692,ns
+Healthy vs OSCC+OPMD,Li 2019,Fusobacteriota,0.16061299552459615,0.7831729582505047,ns
+Healthy vs OSCC+OPMD,Li 2019,Firmicutes,0.024887097460687818,0.9914456031268768,ns
+Healthy vs OSCC+OPMD,Li 2019,Bacteroidota,0.2309282430617175,0.7127937373285489,ns
+Healthy vs OSCC+OPMD,Li 2019,Patescibacteria,0.7592651259530011,0.04486122616867349,*
+Healthy vs OSCC+OPMD,Li 2019,Actinobacteriota,-0.08881347752581757,0.9117833748994989,ns
+Healthy vs OSCC+OPMD,Li 2019,Proteobacteria,-0.012644102927728999,0.516926684990952,ns
+Healthy vs OSCC+OPMD,Li 2021,Spirochaetota,2.9614539621779126,6.588471481546292e-05,***
+Healthy vs OSCC+OPMD,Li 2021,Fusobacteriota,0.7549431676610546,0.000683268973275664,***
+Healthy vs OSCC+OPMD,Li 2021,Firmicutes,-0.6128066147364225,3.065823088706288e-05,***
+Healthy vs OSCC+OPMD,Li 2021,Bacteroidota,1.2620073817656148,5.004949076217634e-06,***
+Healthy vs OSCC+OPMD,Li 2021,Patescibacteria,2.3118655042999685,0.0038365139834001596,**
+Healthy vs OSCC+OPMD,Li 2021,Actinobacteriota,-0.995326550199386,0.00012717242427278408,***
+Healthy vs OSCC+OPMD,Li 2021,Proteobacteria,0.048796685274640685,0.2893913059703208,ns
+Healthy vs OSCC+OPMD,Yu 2020,Spirochaetota,1.7310951701840225,0.21306683988613417,ns
+Healthy vs OSCC+OPMD,Yu 2020,Fusobacteriota,-0.7052311396060528,0.07344300106744597,ns
+Healthy vs OSCC+OPMD,Yu 2020,Firmicutes,-0.07288791777531091,0.4134498777240816,ns
+Healthy vs OSCC+OPMD,Yu 2020,Bacteroidota,1.7667342456036057,0.11523456496407007,ns
+Healthy vs OSCC+OPMD,Yu 2020,Patescibacteria,-0.371102870672289,0.23624040442401828,ns
+Healthy vs OSCC+OPMD,Yu 2020,Actinobacteriota,-0.30972148895776985,0.2374751893044208,ns
+Healthy vs OSCC+OPMD,Yu 2020,Proteobacteria,-0.1977283125249174,0.20330492675053213,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Spirochaetota,12.79614352590025,0.30011934572744103,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Fusobacteriota,11.630628525757853,0.4586135419373286,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Firmicutes,17.864644836648754,0.002167039693882358,**
+Healthy vs OSCC+OPMD,Wang 2020 (1),Bacteroidota,4.657200281964791,0.0021962786943087137,**
+Healthy vs OSCC+OPMD,Wang 2020 (1),Patescibacteria,11.87796528726744,0.24160803207947879,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Actinobacteriota,16.541226745469682,0.0035290648476504908,**
+Healthy vs OSCC+OPMD,Wang 2020 (1),Proteobacteria,1.109848948874791,0.13059017812547913,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Spirochaetota,0.7440063337539744,0.27227431124086054,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Fusobacteriota,-0.20978342899639804,0.5993594250695682,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Firmicutes,0.3438999894899551,0.0275795426143506,*
+Healthy vs OSCC+OPMD,Wang 2020 (2),Bacteroidota,-0.17830043939203383,0.20124167872853516,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Patescibacteria,-0.4944335374192022,0.765635425655339,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Actinobacteriota,0.4116552882220992,0.16520077791998178,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Proteobacteria,-0.04963042102933469,0.4376179570308162,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Spirochaetota,-2.8890566230270878,0.25883077480566863,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Fusobacteriota,0.28113595957383625,0.8591408591408591,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Firmicutes,-0.15954154566164125,0.6786546786546787,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Bacteroidota,0.1801697463957985,0.594072594072594,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Patescibacteria,-2.061089446691243,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Actinobacteriota,1.2526161832228828,0.37096237096237095,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Proteobacteria,-0.5784149954947029,0.7678987678987679,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Spirochaetota,0.5524778097737224,0.02840686286533608,*
+Healthy vs OSCC+OPMD,PRJDB12280,Fusobacteriota,0.39305784144569655,0.010388612970743632,*
+Healthy vs OSCC+OPMD,PRJDB12280,Firmicutes,-0.1600618308116158,0.36335493397486185,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Bacteroidota,0.11396572812034408,0.19911379630047177,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Patescibacteria,-0.7550520853682711,0.30033644830990824,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Actinobacteriota,0.15100152733122588,0.01387332719811854,*
+Healthy vs OSCC+OPMD,PRJDB12280,Proteobacteria,0.07008237502151746,0.2540389228209621,ns
+Healthy vs OSCC+OPMD,Zhang,Spirochaetota,2.1474107669375035,0.10139960037752843,ns
+Healthy vs OSCC+OPMD,Zhang,Fusobacteriota,1.2199644763607163,6.016952512682025e-06,***
+Healthy vs OSCC+OPMD,Zhang,Firmicutes,-0.5902704937831963,8.391869292415666e-05,***
+Healthy vs OSCC+OPMD,Zhang,Bacteroidota,0.6553106186970875,9.680833049114399e-05,***
+Healthy vs OSCC+OPMD,Zhang,Patescibacteria,-0.7737291319030755,0.15587969926254175,ns
+Healthy vs OSCC+OPMD,Zhang,Actinobacteriota,-1.8289115511186727,7.551605464884728e-07,***
+Healthy vs OSCC+OPMD,Zhang,Proteobacteria,-0.21777740661325584,0.28996365553878367,ns
+Healthy vs OSCC+OPMD,"Oyeyemi et al.,",Spirochaetota,-3.1807092779093185,0.08839356328671552,ns
+Healthy vs OSCC+OPMD,"Oyeyemi et al.,",Fusobacteriota,0.03511124626256981,0.7336336437678685,ns
+Healthy vs OSCC+OPMD,"Oyeyemi et al.,",Firmicutes,0.3104666158195831,0.24132159301718004,ns
+Healthy vs OSCC+OPMD,"Oyeyemi et al.,",Bacteroidota,0.25410978283855756,0.6231762238821174,ns
+Healthy vs OSCC+OPMD,"Oyeyemi et al.,",Patescibacteria,0.01967431119212294,0.4256100315999112,ns
+Healthy vs OSCC+OPMD,"Oyeyemi et al.,",Actinobacteriota,-0.41145594714020867,0.5707503880581739,ns
+Healthy vs OSCC+OPMD,"Oyeyemi et al.,",Proteobacteria,-1.0953385069486252,0.10410988966022681,ns
+Healthy vs OSCC+OPMD,Perera,Spirochaetota,3.3249663071421294,0.26005140839266805,ns
+Healthy vs OSCC+OPMD,Perera,Fusobacteriota,0.8659772441674743,0.15422479778273648,ns
+Healthy vs OSCC+OPMD,Perera,Firmicutes,-0.11754107965261405,0.44511145053926726,ns
+Healthy vs OSCC+OPMD,Perera,Bacteroidota,1.4859131808129848,0.003380318298567852,**
+Healthy vs OSCC+OPMD,Perera,Patescibacteria,-1.1833105553082854,0.10916974738651126,ns
+Healthy vs OSCC+OPMD,Perera,Actinobacteriota,-1.2584328000574705,0.0064177016704179985,**
+Healthy vs OSCC+OPMD,Perera,Proteobacteria,-0.27547747352775814,0.3860120097552481,ns
+Healthy vs OSCC+OPMD,Srivastava,Spirochaetota,-0.5135948413907443,0.1893362783152216,ns
+Healthy vs OSCC+OPMD,Srivastava,Fusobacteriota,0.969518672252249,0.0043201840403311225,**
+Healthy vs OSCC+OPMD,Srivastava,Firmicutes,-0.08669075436104912,0.4734806277722057,ns
+Healthy vs OSCC+OPMD,Srivastava,Bacteroidota,0.4194227221341665,0.022269911309813137,*
+Healthy vs OSCC+OPMD,Srivastava,Patescibacteria,1.1428564666678576,0.22869435423745565,ns
+Healthy vs OSCC+OPMD,Srivastava,Actinobacteriota,-0.22132339883240437,0.05651653736796189,ns
+Healthy vs OSCC+OPMD,Srivastava,Proteobacteria,-0.2691520003878014,0.14784658271436188,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Spirochaetota,3.2674643219341064,0.01737935041405784,*
+Healthy vs OSCC+OPMD,Al-Hebshi,Fusobacteriota,0.9240994762704936,0.06786818721248442,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Firmicutes,-0.39842633818456863,0.189543984158981,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Bacteroidota,0.06984483098569529,0.6553614390103917,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Patescibacteria,-0.4467494617319146,0.32074270052724196,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Actinobacteriota,-2.035481230789495,0.0006219975867469958,***
+Healthy vs OSCC+OPMD,Al-Hebshi,Proteobacteria,0.5715466060849087,0.29767675447218034,ns
+Healthy vs OSCC+OPMD,Sawant,Spirochaetota,-0.3029619368315848,0.11016916913211432,ns
+Healthy vs OSCC+OPMD,Sawant,Fusobacteriota,-0.0871178956883878,0.45922278765742675,ns
+Healthy vs OSCC+OPMD,Sawant,Firmicutes,0.031158776360749936,0.5204671629437521,ns
+Healthy vs OSCC+OPMD,Sawant,Bacteroidota,0.22173032222706962,0.21627276192970935,ns
+Healthy vs OSCC+OPMD,Sawant,Patescibacteria,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Sawant,Actinobacteriota,-0.012306791485893597,0.8211805112443354,ns
+Healthy vs OSCC+OPMD,Sawant,Proteobacteria,-0.25606623320684835,0.014607088419948826,*
+Healthy vs OSCC+OPMD,Zhou,Spirochaetota,-0.19964871030749842,0.8851319928484934,ns
+Healthy vs OSCC+OPMD,Zhou,Fusobacteriota,0.1343608191378799,0.6462372247917461,ns
+Healthy vs OSCC+OPMD,Zhou,Firmicutes,-0.11933595097981178,0.4693716728088231,ns
+Healthy vs OSCC+OPMD,Zhou,Bacteroidota,-0.12107963077310556,0.6687403925473538,ns
+Healthy vs OSCC+OPMD,Zhou,Patescibacteria,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhou,Actinobacteriota,0.2546716089109169,0.9318031240409888,ns
+Healthy vs OSCC+OPMD,Zhou,Proteobacteria,0.25244702715911,0.34256475204682924,ns
+Healthy vs OSCC+OPMD,Granato,Spirochaetota,4.980218697847441,0.009470456968462874,**
+Healthy vs OSCC+OPMD,Granato,Fusobacteriota,0.19084762222010454,0.5168109442813745,ns
+Healthy vs OSCC+OPMD,Granato,Firmicutes,-0.04608888900421338,0.7925910057196521,ns
+Healthy vs OSCC+OPMD,Granato,Bacteroidota,0.2524078936321743,0.4641752047803388,ns
+Healthy vs OSCC+OPMD,Granato,Patescibacteria,2.2681511612259873,0.2722627642927592,ns
+Healthy vs OSCC+OPMD,Granato,Actinobacteriota,-0.7631414244120259,0.015376770063503358,*
+Healthy vs OSCC+OPMD,Granato,Proteobacteria,-0.05387368886898467,0.8256242530236834,ns
+Healthy vs OSCC+OPMD,"Saxena et al., ",Spirochaetota,0.17605798885472151,0.20340900228104974,ns
+Healthy vs OSCC+OPMD,"Saxena et al., ",Fusobacteriota,0.8649229082741974,0.10806853753857197,ns
+Healthy vs OSCC+OPMD,"Saxena et al., ",Firmicutes,-0.21414105531899016,0.01665290078295564,*
+Healthy vs OSCC+OPMD,"Saxena et al., ",Bacteroidota,1.1962767677889163,3.356150452970175e-06,***
+Healthy vs OSCC+OPMD,"Saxena et al., ",Patescibacteria,0.8557498694779628,0.30539410009830736,ns
+Healthy vs OSCC+OPMD,"Saxena et al., ",Actinobacteriota,-0.5631988248501807,0.049221066534858304,*
+Healthy vs OSCC+OPMD,"Saxena et al., ",Proteobacteria,-0.11040437609160089,0.2073902716190268,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Spirochaetota,0.0,1.0,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Fusobacteriota,0.3062305867767519,0.15019686081365483,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Firmicutes,0.016262062620598358,0.7592491220059803,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Bacteroidota,0.1542198722653082,0.43589920073512256,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Patescibacteria,0.3254439358763833,0.3444356547133417,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Actinobacteriota,-1.5443544644772111,0.0028195613210794824,**
+Healthy vs OSCC+OPMD,PRJNA1203737,Proteobacteria,-0.13147658126460965,0.008981413527663571,**
+Healthy vs OSCC+OPMD,Herreros 2023,Spirochaetota,-0.16230357803879278,0.36928120364774597,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Fusobacteriota,0.48343248313155446,0.38620503946374196,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Firmicutes,0.6387092521524501,0.07134135290290376,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Bacteroidota,0.02776201116143319,0.42587996413633167,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Patescibacteria,-0.9005909963112461,0.2035919650266379,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Actinobacteriota,0.5179092273944985,0.3861594185431556,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Proteobacteria,-0.4260047350392938,0.12218080604180717,ns
+Healthy vs OSCC+OPMD,Chen 2021,Spirochaetota,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Fusobacteriota,-0.09508004548354086,0.2062929809033286,ns
+Healthy vs OSCC+OPMD,Chen 2021,Firmicutes,0.48632159568310146,0.03180552826207897,*
+Healthy vs OSCC+OPMD,Chen 2021,Bacteroidota,0.3718700506674982,0.8605091096570326,ns
+Healthy vs OSCC+OPMD,Chen 2021,Patescibacteria,-0.304938519796283,0.25789880876583215,ns
+Healthy vs OSCC+OPMD,Chen 2021,Actinobacteriota,-0.047123940849827545,0.9164878423084776,ns
+Healthy vs OSCC+OPMD,Chen 2021,Proteobacteria,1.8758290564853464,0.6700651551396898,ns
+OPMD vs OSCC,Herreros 2023,Proteobacteria,-0.6831279496326549,0.07362933696066021,ns
+OPMD vs OSCC,Herreros 2023,Patescibacteria,1.8580490897534343,0.7546526563246256,ns
+OPMD vs OSCC,Herreros 2023,Cyanobacteria,2.592214402782816,0.8994936402737294,ns
+OPMD vs OSCC,Herreros 2023,Fusobacteriota,1.2500767059811564,0.002697159366346053,**
+OPMD vs OSCC,Herreros 2023,Chloroflexi,0.0,1.0,ns
+OPMD vs OSCC,Herreros 2023,Deinococcota,0.0,1.0,ns
+OPMD vs OSCC,Herreros 2023,Firmicutes,-0.5056975013641304,0.43850233266267513,ns
+OPMD vs OSCC,Herreros 2023,Methylomirabilota,0.0,1.0,ns
+OPMD vs OSCC,Herreros 2023,Desulfobacterota,0.0,1.0,ns
+OPMD vs OSCC,Herreros 2023,Nitrospirota,0.0,1.0,ns
+OPMD vs OSCC,Herreros 2023,Acidobacteriota,0.0,1.0,ns
+OPMD vs OSCC,Herreros 2023,Campylobacterota,0.0,1.0,ns
+OPMD vs OSCC,Herreros 2023,Bacteroidota,0.5534853167016596,0.047020833768473345,*
+OPMD vs OSCC,Herreros 2023,Verrucomicrobiota,-1.9881579578227313,0.017638463061928657,*
+OPMD vs OSCC,Herreros 2023,Actinobacteriota,-3.286301165135351,9.517058259882599e-05,***
+OPMD vs OSCC,Chen 2021,Proteobacteria,3.671519882605295,0.13014376466183847,ns
+OPMD vs OSCC,Chen 2021,Patescibacteria,-0.3543579005243081,0.4296790790891768,ns
+OPMD vs OSCC,Chen 2021,Cyanobacteria,-1.2519508176452612,0.4330099666621513,ns
+OPMD vs OSCC,Chen 2021,Fusobacteriota,-0.31938618698139887,0.11422557129602684,ns
+OPMD vs OSCC,Chen 2021,Chloroflexi,0.6616830481470416,0.5215958834073662,ns
+OPMD vs OSCC,Chen 2021,Deinococcota,0.33202165231586955,0.30553441922974334,ns
+OPMD vs OSCC,Chen 2021,Firmicutes,0.7152904216785108,0.0024112028324476116,**
+OPMD vs OSCC,Chen 2021,Methylomirabilota,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Desulfobacterota,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Nitrospirota,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Acidobacteriota,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Campylobacterota,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Bacteroidota,-0.5905897036293379,0.612969259595642,ns
+OPMD vs OSCC,Chen 2021,Verrucomicrobiota,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Actinobacteriota,-1.0400178398073507,0.22805121336668577,ns

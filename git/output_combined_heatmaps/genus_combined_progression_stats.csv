@@ -1,0 +1,761 @@
+Comparison,Study,Taxon,log2_Fold_Change,MWU_P_Value,Significance
+Healthy vs OPMD,Ju 2019,Alloprevotella,2.474784588678525,0.0013799718683047161,**
+Healthy vs OPMD,Ju 2019,Muribaculaceae,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Treponema,0.8635977957307717,0.1130549644715051,ns
+Healthy vs OPMD,Ju 2019,Reyranella,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Caulobacter,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Achromobacter,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Phyllobacterium,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Woesearchaeales,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Neisseria,1.2991683388765882,0.0058704530698718916,**
+Healthy vs OPMD,Ju 2019,Veillonella,1.101996121429137,0.010408899871719585,*
+Healthy vs OPMD,Ju 2019,Streptococcus,0.5889237458391897,0.19767369926467948,ns
+Healthy vs OPMD,Ju 2019,Sphingomonas,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Actinobacillus,0.25027156557131675,0.6928093086884282,ns
+Healthy vs OPMD,Ju 2019,Porphyromonas,1.2229016923649503,0.017378494606599612,*
+Healthy vs OPMD,Ju 2019,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Granulicatella,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Cutibacterium,0.0,1.0,ns
+Healthy vs OPMD,Ju 2019,Selenomonas,0.39481235336471127,0.37050042922291293,ns
+Healthy vs OPMD,Ju 2019,Leptotrichia,0.002682931057131991,0.2568718648628555,ns
+Healthy vs OPMD,Ju 2019,Staphylococcus,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Alloprevotella,0.10825336412840611,0.551000465090092,ns
+Healthy vs OPMD,Li 2019,Muribaculaceae,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Treponema,0.6204182020088898,0.12814889185858666,ns
+Healthy vs OPMD,Li 2019,Reyranella,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Caulobacter,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Achromobacter,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Phyllobacterium,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Woesearchaeales,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Neisseria,0.3905351824390623,0.7893212671904545,ns
+Healthy vs OPMD,Li 2019,Veillonella,-0.08216150045075131,0.9637327870567843,ns
+Healthy vs OPMD,Li 2019,Streptococcus,-0.00856924900239244,0.9529597058090238,ns
+Healthy vs OPMD,Li 2019,Sphingomonas,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Actinobacillus,-0.9358978494738235,0.9579457805663087,ns
+Healthy vs OPMD,Li 2019,Porphyromonas,-0.7827829144693206,0.5358571866609715,ns
+Healthy vs OPMD,Li 2019,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Granulicatella,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Cutibacterium,0.0,1.0,ns
+Healthy vs OPMD,Li 2019,Selenomonas,0.7236115849314625,0.05865160305569857,ns
+Healthy vs OPMD,Li 2019,Leptotrichia,0.5602458138734729,0.4598366970888489,ns
+Healthy vs OPMD,Li 2019,Staphylococcus,-5.307038636292245,0.6154346959697365,ns
+Healthy vs OPMD,Li 2021,Alloprevotella,1.5355310010148024,0.00022140587406272916,***
+Healthy vs OPMD,Li 2021,Muribaculaceae,-1.9767463862917434,0.3077822773640051,ns
+Healthy vs OPMD,Li 2021,Treponema,3.052112809101807,5.57086532722324e-05,***
+Healthy vs OPMD,Li 2021,Reyranella,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Caulobacter,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Achromobacter,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Phyllobacterium,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Woesearchaeales,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Neisseria,0.2622854060393416,0.18132084872568344,ns
+Healthy vs OPMD,Li 2021,Veillonella,0.06642148807438968,0.5198375077168678,ns
+Healthy vs OPMD,Li 2021,Streptococcus,-1.0516403880391436,5.580046766430756e-05,***
+Healthy vs OPMD,Li 2021,Sphingomonas,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Actinobacillus,0.23334984950402546,0.3358557312264646,ns
+Healthy vs OPMD,Li 2021,Porphyromonas,1.2254107819438789,0.00047366968396207233,***
+Healthy vs OPMD,Li 2021,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Granulicatella,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Cutibacterium,0.0,1.0,ns
+Healthy vs OPMD,Li 2021,Selenomonas,1.142386043278016,0.013683463306120759,*
+Healthy vs OPMD,Li 2021,Leptotrichia,-0.03886898988736454,0.07633413675690139,ns
+Healthy vs OPMD,Li 2021,Staphylococcus,0.0,1.0,ns
+Healthy vs OPMD,Yu 2020,Alloprevotella,4.123131256037497,0.001927360541092611,**
+Healthy vs OPMD,Yu 2020,Muribaculaceae,10.60094893570764,0.012528320996189224,*
+Healthy vs OPMD,Yu 2020,Treponema,1.971026826478542,0.18145545479660052,ns
+Healthy vs OPMD,Yu 2020,Reyranella,0.0,1.0,ns
+Healthy vs OPMD,Yu 2020,Caulobacter,0.0,1.0,ns
+Healthy vs OPMD,Yu 2020,Achromobacter,0.0,1.0,ns
+Healthy vs OPMD,Yu 2020,Phyllobacterium,0.0,1.0,ns
+Healthy vs OPMD,Yu 2020,Woesearchaeales,0.0,1.0,ns
+Healthy vs OPMD,Yu 2020,Neisseria,-0.3178354040247587,0.027022629142120554,*
+Healthy vs OPMD,Yu 2020,Veillonella,-0.2095817403961826,0.18260646626753663,ns
+Healthy vs OPMD,Yu 2020,Streptococcus,-0.3732716052893677,0.3175141012365129,ns
+Healthy vs OPMD,Yu 2020,Sphingomonas,-0.484954790374982,0.12239355561159089,ns
+Healthy vs OPMD,Yu 2020,Actinobacillus,0.5355654612942611,0.6646340136322981,ns
+Healthy vs OPMD,Yu 2020,Porphyromonas,-0.43881199833615164,0.1818875171449007,ns
+Healthy vs OPMD,Yu 2020,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OPMD,Yu 2020,Granulicatella,0.0,1.0,ns
+Healthy vs OPMD,Yu 2020,Cutibacterium,0.0,1.0,ns
+Healthy vs OPMD,Yu 2020,Selenomonas,0.21538161205027073,0.5256614505249123,ns
+Healthy vs OPMD,Yu 2020,Leptotrichia,-1.119291457373429,0.005376286288077561,**
+Healthy vs OPMD,Yu 2020,Staphylococcus,-1.6474677590143736,0.009216826233253997,**
+Healthy vs OPMD,Wang 2020 (1),Alloprevotella,12.713471530770692,0.30011934572744103,ns
+Healthy vs OPMD,Wang 2020 (1),Muribaculaceae,14.168995952509276,0.1525491256389562,ns
+Healthy vs OPMD,Wang 2020 (1),Treponema,13.273321865117113,0.3710163230789385,ns
+Healthy vs OPMD,Wang 2020 (1),Reyranella,16.497908471707774,0.0035290648476504908,**
+Healthy vs OPMD,Wang 2020 (1),Caulobacter,16.414795852214464,0.008612165702912603,**
+Healthy vs OPMD,Wang 2020 (1),Achromobacter,16.104326922644034,0.0055887419364018245,**
+Healthy vs OPMD,Wang 2020 (1),Phyllobacterium,15.129445333166052,0.05174368523286629,ns
+Healthy vs OPMD,Wang 2020 (1),Woesearchaeales,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (1),Neisseria,10.772522218185689,0.7373156772164182,ns
+Healthy vs OPMD,Wang 2020 (1),Veillonella,10.294340133331321,0.5718690505787971,ns
+Healthy vs OPMD,Wang 2020 (1),Streptococcus,12.82606303083807,0.7373156772164182,ns
+Healthy vs OPMD,Wang 2020 (1),Sphingomonas,15.40419239524949,0.008612165702912603,**
+Healthy vs OPMD,Wang 2020 (1),Actinobacillus,8.738995033605244,0.7373156772164182,ns
+Healthy vs OPMD,Wang 2020 (1),Porphyromonas,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (1),Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (1),Granulicatella,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (1),Cutibacterium,9.593693929922479,0.5718690505787971,ns
+Healthy vs OPMD,Wang 2020 (1),Selenomonas,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (1),Leptotrichia,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (1),Staphylococcus,12.433172612977648,0.30011934572744103,ns
+Healthy vs OPMD,Wang 2020 (2),Alloprevotella,-0.8936301375815753,0.009029681643712626,**
+Healthy vs OPMD,Wang 2020 (2),Muribaculaceae,-3.9909563494303364,0.11319455899908955,ns
+Healthy vs OPMD,Wang 2020 (2),Treponema,0.6731904433390967,0.30800220862614813,ns
+Healthy vs OPMD,Wang 2020 (2),Reyranella,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Caulobacter,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Achromobacter,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Phyllobacterium,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Woesearchaeales,14.609698181084001,0.5017419462882124,ns
+Healthy vs OPMD,Wang 2020 (2),Neisseria,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Veillonella,0.03234362603960377,0.5987493295272661,ns
+Healthy vs OPMD,Wang 2020 (2),Streptococcus,0.22653516842753457,0.1425946290385368,ns
+Healthy vs OPMD,Wang 2020 (2),Sphingomonas,-0.7574613883782167,0.6234281205543015,ns
+Healthy vs OPMD,Wang 2020 (2),Actinobacillus,-0.2731115037551516,0.6672781485416793,ns
+Healthy vs OPMD,Wang 2020 (2),Porphyromonas,-0.22829583074830853,0.23643249392909482,ns
+Healthy vs OPMD,Wang 2020 (2),Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Granulicatella,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Cutibacterium,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Selenomonas,0.0,1.0,ns
+Healthy vs OPMD,Wang 2020 (2),Leptotrichia,-0.27502779974012237,0.01608099648973327,*
+Healthy vs OPMD,Wang 2020 (2),Staphylococcus,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Alloprevotella,-0.6124002493643399,0.5399292844200788,ns
+Healthy vs OPMD,Herreros 2021,Muribaculaceae,-1.665932590497425,0.38731560150400535,ns
+Healthy vs OPMD,Herreros 2021,Treponema,-2.87773539545221,0.25883077480566863,ns
+Healthy vs OPMD,Herreros 2021,Reyranella,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Caulobacter,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Achromobacter,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Phyllobacterium,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Woesearchaeales,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Neisseria,0.4839476597760558,0.6670502444775708,ns
+Healthy vs OPMD,Herreros 2021,Veillonella,1.2766533857403188,0.1775220984657251,ns
+Healthy vs OPMD,Herreros 2021,Streptococcus,0.32783501639730567,0.6786546786546787,ns
+Healthy vs OPMD,Herreros 2021,Sphingomonas,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Actinobacillus,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Porphyromonas,-0.2444632226583251,0.7678987678987679,ns
+Healthy vs OPMD,Herreros 2021,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Granulicatella,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2021,Cutibacterium,-2.80648493152127,0.15148610032214072,ns
+Healthy vs OPMD,Herreros 2021,Selenomonas,-1.6392068965234063,0.5746280705895831,ns
+Healthy vs OPMD,Herreros 2021,Leptotrichia,1.1515041558131751,0.3096903096903097,ns
+Healthy vs OPMD,Herreros 2021,Staphylococcus,-2.3694283947210666,0.12904130509946812,ns
+Healthy vs OPMD,PRJDB12280,Alloprevotella,0.7493972955885004,0.0006407345025617199,***
+Healthy vs OPMD,PRJDB12280,Muribaculaceae,0.0,1.0,ns
+Healthy vs OPMD,PRJDB12280,Treponema,0.5415956995880209,0.029475133238281385,*
+Healthy vs OPMD,PRJDB12280,Reyranella,0.0,1.0,ns
+Healthy vs OPMD,PRJDB12280,Caulobacter,0.0,1.0,ns
+Healthy vs OPMD,PRJDB12280,Achromobacter,0.0,1.0,ns
+Healthy vs OPMD,PRJDB12280,Phyllobacterium,0.0,1.0,ns
+Healthy vs OPMD,PRJDB12280,Woesearchaeales,0.0,1.0,ns
+Healthy vs OPMD,PRJDB12280,Neisseria,0.06513238587780978,0.32537131298192046,ns
+Healthy vs OPMD,PRJDB12280,Veillonella,0.12952619533569346,0.12906550649533974,ns
+Healthy vs OPMD,PRJDB12280,Streptococcus,-0.26779398417285905,0.8368039720834282,ns
+Healthy vs OPMD,PRJDB12280,Sphingomonas,-8.186759751686564,0.004038277286980407,**
+Healthy vs OPMD,PRJDB12280,Actinobacillus,-0.3270327224130731,0.08878146357645986,ns
+Healthy vs OPMD,PRJDB12280,Porphyromonas,0.2391692475789416,0.22174615177497825,ns
+Healthy vs OPMD,PRJDB12280,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OPMD,PRJDB12280,Granulicatella,0.0,1.0,ns
+Healthy vs OPMD,PRJDB12280,Cutibacterium,-4.244855256178622,0.16721192113057193,ns
+Healthy vs OPMD,PRJDB12280,Selenomonas,0.11315701826718706,0.2083062549077871,ns
+Healthy vs OPMD,PRJDB12280,Leptotrichia,0.24263467508909117,0.1466539481621849,ns
+Healthy vs OPMD,PRJDB12280,Staphylococcus,-8.108239387021891,0.12235003094676386,ns
+Healthy vs OPMD,Herreros 2023,Alloprevotella,0.34824777788316896,1.0,ns
+Healthy vs OPMD,Herreros 2023,Muribaculaceae,1.2385517280260558,0.2446549159662742,ns
+Healthy vs OPMD,Herreros 2023,Treponema,-1.135585291013512,0.1273723774086006,ns
+Healthy vs OPMD,Herreros 2023,Reyranella,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2023,Caulobacter,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2023,Achromobacter,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2023,Phyllobacterium,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2023,Woesearchaeales,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2023,Neisseria,1.031498041745222,0.606002665842289,ns
+Healthy vs OPMD,Herreros 2023,Veillonella,1.2891397620405813,0.18375984666467815,ns
+Healthy vs OPMD,Herreros 2023,Streptococcus,1.3228916209328687,0.026293114325465862,*
+Healthy vs OPMD,Herreros 2023,Sphingomonas,2.991313287398735,0.6787076621700574,ns
+Healthy vs OPMD,Herreros 2023,Actinobacillus,-2.7952570974933173,0.5741262174346232,ns
+Healthy vs OPMD,Herreros 2023,Porphyromonas,-0.8632793858445812,0.5785775184365685,ns
+Healthy vs OPMD,Herreros 2023,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2023,Granulicatella,0.0,1.0,ns
+Healthy vs OPMD,Herreros 2023,Cutibacterium,-2.571221224715528,0.019233808623887936,*
+Healthy vs OPMD,Herreros 2023,Selenomonas,-1.1361857870549774,0.23461622994749587,ns
+Healthy vs OPMD,Herreros 2023,Leptotrichia,-1.6762826002504174,0.21871381370049225,ns
+Healthy vs OPMD,Herreros 2023,Staphylococcus,-2.6859314736358737,0.028046670755614404,*
+Healthy vs OPMD,Chen 2021,Alloprevotella,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Muribaculaceae,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Treponema,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Reyranella,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Caulobacter,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Achromobacter,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Phyllobacterium,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Woesearchaeales,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Neisseria,-0.1420941320405789,0.048619930269827125,*
+Healthy vs OPMD,Chen 2021,Veillonella,-0.17533927991843204,0.2143051974672624,ns
+Healthy vs OPMD,Chen 2021,Streptococcus,-0.5285698760209198,0.5108006744965122,ns
+Healthy vs OPMD,Chen 2021,Sphingomonas,2.315181590839363,0.26249368029028763,ns
+Healthy vs OPMD,Chen 2021,Actinobacillus,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Porphyromonas,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Granulicatella,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Cutibacterium,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Selenomonas,0.0,1.0,ns
+Healthy vs OPMD,Chen 2021,Leptotrichia,-0.0872566537166942,0.3390711301791979,ns
+Healthy vs OPMD,Chen 2021,Staphylococcus,0.0,1.0,ns
+Healthy vs OSCC,Zhang,Pseudomonas,2.3798539933414853,0.973278702388431,ns
+Healthy vs OSCC,Zhang,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC,Zhang,Peptostreptococcus,2.254858286670709,0.0014956674180954357,**
+Healthy vs OSCC,Zhang,Parvimonas,1.7566840439681548,0.008670188868425754,**
+Healthy vs OSCC,Zhang,Capnocytophaga,1.041094687950537,0.03489522303303364,*
+Healthy vs OSCC,Zhang,Fusobacterium,1.7504895720262004,3.5601853563433155e-07,***
+Healthy vs OSCC,Zhang,Selenomonas,0.8919707341206515,0.0041452332188146365,**
+Healthy vs OSCC,Zhang,Prevotella,0.46451949647652047,0.179969819280686,ns
+Healthy vs OSCC,Zhang,Myroides,0.0,1.0,ns
+Healthy vs OSCC,Zhang,Psychrobacter,0.0,1.0,ns
+Healthy vs OSCC,Zhang,Clostridia_UCG-014,0.0,1.0,ns
+Healthy vs OSCC,Zhang,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC,Zhang,Streptococcus,-0.9909518600994336,3.1062064402383136e-06,***
+Healthy vs OSCC,Zhang,Staphylococcus,2.120206922952017,0.7545791437005187,ns
+Healthy vs OSCC,Zhang,Corynebacterium,-2.046314556050724,0.009334608249061902,**
+Healthy vs OSCC,Zhang,Actinomyces,-2.0791608809864583,0.0025282278269395347,**
+Healthy vs OSCC,Zhang,Rothia,-1.8700491151526566,3.0374060731369428e-05,***
+Healthy vs OSCC,Zhang,Lautropia,-1.6466380752526266,0.014716285874293652,*
+Healthy vs OSCC,Zhang,Actinobacillus,-0.9797470180319262,0.7297046800280567,ns
+Healthy vs OSCC,Zhang,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC,Perera,Pseudomonas,3.6317001631249575,0.11331575697611994,ns
+Healthy vs OSCC,Perera,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC,Perera,Peptostreptococcus,0.147072472607662,0.7104070866820188,ns
+Healthy vs OSCC,Perera,Parvimonas,0.6745057850183099,0.0595428119289674,ns
+Healthy vs OSCC,Perera,Capnocytophaga,3.0048594809509077,0.001406289074169857,**
+Healthy vs OSCC,Perera,Fusobacterium,1.9834404642554324,0.5619977361262252,ns
+Healthy vs OSCC,Perera,Selenomonas,-0.07334011327775782,0.3353494024637572,ns
+Healthy vs OSCC,Perera,Prevotella,1.3477963861434419,0.021847808338964568,*
+Healthy vs OSCC,Perera,Myroides,0.0,1.0,ns
+Healthy vs OSCC,Perera,Psychrobacter,0.0,1.0,ns
+Healthy vs OSCC,Perera,Clostridia_UCG-014,-0.07669114877782819,0.5815505118893026,ns
+Healthy vs OSCC,Perera,Lactococcus,-8.945767493359378,0.17810193083153913,ns
+Healthy vs OSCC,Perera,Streptococcus,-0.21529191179268545,0.3893521340703039,ns
+Healthy vs OSCC,Perera,Staphylococcus,-8.342255672140434,5.517005352438375e-05,***
+Healthy vs OSCC,Perera,Corynebacterium,-5.3657179333772,0.00036427315943421895,***
+Healthy vs OSCC,Perera,Actinomyces,0.35896453084418695,0.9849544744637697,ns
+Healthy vs OSCC,Perera,Rothia,-1.187788187045958,0.08657198551079809,ns
+Healthy vs OSCC,Perera,Lautropia,-2.9242558077533207,0.028873842090736353,*
+Healthy vs OSCC,Perera,Actinobacillus,-4.279709559673671,0.04016504981515856,*
+Healthy vs OSCC,Perera,Cutibacterium,-9.67133115779808,0.00011984917134359017,***
+Healthy vs OSCC,Srivastava,Pseudomonas,11.166281367505697,0.0001669860144431449,***
+Healthy vs OSCC,Srivastava,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC,Srivastava,Peptostreptococcus,0.8802135917838622,0.11985556595924766,ns
+Healthy vs OSCC,Srivastava,Parvimonas,2.0767930392671126,0.04530619386193143,*
+Healthy vs OSCC,Srivastava,Capnocytophaga,2.1470000288485385,0.0010140986852160438,**
+Healthy vs OSCC,Srivastava,Fusobacterium,1.521063105993975,0.0016252575462520652,**
+Healthy vs OSCC,Srivastava,Selenomonas,1.1930575299454782,0.6948910198677665,ns
+Healthy vs OSCC,Srivastava,Prevotella,0.001565621326309609,0.8392322130718609,ns
+Healthy vs OSCC,Srivastava,Myroides,0.0,1.0,ns
+Healthy vs OSCC,Srivastava,Psychrobacter,0.0,1.0,ns
+Healthy vs OSCC,Srivastava,Clostridia_UCG-014,0.17981409094180106,0.7148519462688206,ns
+Healthy vs OSCC,Srivastava,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC,Srivastava,Streptococcus,-0.14730806198503557,0.7352681529274933,ns
+Healthy vs OSCC,Srivastava,Staphylococcus,0.0,1.0,ns
+Healthy vs OSCC,Srivastava,Corynebacterium,-2.8015647587676757,6.42982843483578e-05,***
+Healthy vs OSCC,Srivastava,Actinomyces,-0.3701653485934589,0.33691523838231996,ns
+Healthy vs OSCC,Srivastava,Rothia,-0.23447789824128995,0.01436384760113641,*
+Healthy vs OSCC,Srivastava,Lautropia,2.762286476430528,0.7148519462688206,ns
+Healthy vs OSCC,Srivastava,Actinobacillus,0.10506287325796758,0.39414872806743595,ns
+Healthy vs OSCC,Srivastava,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC,Al-Hebshi,Pseudomonas,7.022985074762175,1.2703848254671038e-05,***
+Healthy vs OSCC,Al-Hebshi,Escherichia-Shigella,12.71452383921322,0.08063104372594639,ns
+Healthy vs OSCC,Al-Hebshi,Peptostreptococcus,4.942412863492488,1.420640057823867e-05,***
+Healthy vs OSCC,Al-Hebshi,Parvimonas,3.434242197935025,0.00026291148962530515,***
+Healthy vs OSCC,Al-Hebshi,Capnocytophaga,0.7104679026377507,0.39047858543850755,ns
+Healthy vs OSCC,Al-Hebshi,Fusobacterium,1.9118130372605986,0.0013095055882573212,**
+Healthy vs OSCC,Al-Hebshi,Selenomonas,-0.5099402886968933,0.038119180648026094,*
+Healthy vs OSCC,Al-Hebshi,Prevotella,1.3576840471977243,0.002772990472982571,**
+Healthy vs OSCC,Al-Hebshi,Myroides,0.0,1.0,ns
+Healthy vs OSCC,Al-Hebshi,Psychrobacter,0.0,1.0,ns
+Healthy vs OSCC,Al-Hebshi,Clostridia_UCG-014,0.0,1.0,ns
+Healthy vs OSCC,Al-Hebshi,Lactococcus,5.668901227481575,0.9378858817772837,ns
+Healthy vs OSCC,Al-Hebshi,Streptococcus,-0.7862961711740128,0.00904539678500551,**
+Healthy vs OSCC,Al-Hebshi,Staphylococcus,1.4846848879184864,0.04446394177323627,*
+Healthy vs OSCC,Al-Hebshi,Corynebacterium,-2.132609128345668,0.469408921282373,ns
+Healthy vs OSCC,Al-Hebshi,Actinomyces,-0.7705466342542892,0.05943810546080577,ns
+Healthy vs OSCC,Al-Hebshi,Rothia,-2.385269678998497,0.00024130189460035115,***
+Healthy vs OSCC,Al-Hebshi,Lautropia,-2.3058837355801076,0.17771593574477507,ns
+Healthy vs OSCC,Al-Hebshi,Actinobacillus,-2.3389525361300465,0.9493598113021914,ns
+Healthy vs OSCC,Al-Hebshi,Cutibacterium,-2.4178779597793203,0.8241828625287054,ns
+Healthy vs OSCC,Zhou,Pseudomonas,0.367614518394297,0.33006056008729245,ns
+Healthy vs OSCC,Zhou,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC,Zhou,Peptostreptococcus,0.20285913696552466,0.74360775163358,ns
+Healthy vs OSCC,Zhou,Parvimonas,0.1849788838634976,0.4293679471738956,ns
+Healthy vs OSCC,Zhou,Capnocytophaga,-0.34222932202691186,0.9813799963206608,ns
+Healthy vs OSCC,Zhou,Fusobacterium,0.29635516057149514,0.4365932535749367,ns
+Healthy vs OSCC,Zhou,Selenomonas,0.29130730199736493,0.7147031610271355,ns
+Healthy vs OSCC,Zhou,Prevotella,-0.05489127911009418,0.7615820250305428,ns
+Healthy vs OSCC,Zhou,Myroides,0.6521015035976274,0.38084353862030573,ns
+Healthy vs OSCC,Zhou,Psychrobacter,0.46810833549109454,0.45693194891205,ns
+Healthy vs OSCC,Zhou,Clostridia_UCG-014,-0.7949931855038627,0.08802934348550354,ns
+Healthy vs OSCC,Zhou,Lactococcus,0.3878986193437986,0.32312147568038485,ns
+Healthy vs OSCC,Zhou,Streptococcus,-0.782726245818522,0.012516138493417128,*
+Healthy vs OSCC,Zhou,Staphylococcus,0.0,1.0,ns
+Healthy vs OSCC,Zhou,Corynebacterium,1.5498038425386824,0.595358723281384,ns
+Healthy vs OSCC,Zhou,Actinomyces,-0.1944011158567543,0.11116547894872036,ns
+Healthy vs OSCC,Zhou,Rothia,0.29455843664329945,0.24298269377284154,ns
+Healthy vs OSCC,Zhou,Lautropia,-0.19854564302064426,0.3172371971969814,ns
+Healthy vs OSCC,Zhou,Actinobacillus,0.9884306065784584,1.0,ns
+Healthy vs OSCC,Zhou,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC,Saxena,Pseudomonas,5.566234952024483,0.00513118778223412,**
+Healthy vs OSCC,Saxena,Escherichia-Shigella,3.461113479638784,6.1807282664655896e-09,***
+Healthy vs OSCC,Saxena,Peptostreptococcus,0.8463213042381454,0.010145837035216572,*
+Healthy vs OSCC,Saxena,Parvimonas,1.1132370242988745,0.023113396147393928,*
+Healthy vs OSCC,Saxena,Capnocytophaga,2.338387077244969,1.5678071930079395e-08,***
+Healthy vs OSCC,Saxena,Fusobacterium,1.2527667354219516,0.06560621707695682,ns
+Healthy vs OSCC,Saxena,Selenomonas,1.603623934190257,0.01090899096767027,*
+Healthy vs OSCC,Saxena,Prevotella,0.7250469382760326,0.011078477619183532,*
+Healthy vs OSCC,Saxena,Myroides,0.0,1.0,ns
+Healthy vs OSCC,Saxena,Psychrobacter,0.0,1.0,ns
+Healthy vs OSCC,Saxena,Clostridia_UCG-014,0.0,1.0,ns
+Healthy vs OSCC,Saxena,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC,Saxena,Streptococcus,-0.5984116294234949,0.0013488124264374435,**
+Healthy vs OSCC,Saxena,Staphylococcus,-4.320732945380604,5.099842307012337e-06,***
+Healthy vs OSCC,Saxena,Corynebacterium,-1.5862698275692273,2.7101797411862497e-05,***
+Healthy vs OSCC,Saxena,Actinomyces,0.39578547093964933,0.01162773789111347,*
+Healthy vs OSCC,Saxena,Rothia,-0.37241229242601953,0.02774726165102666,*
+Healthy vs OSCC,Saxena,Lautropia,-1.6963922894273784,1.5427640491330367e-07,***
+Healthy vs OSCC,Saxena,Actinobacillus,-0.9982034138761371,2.2184361425180907e-07,***
+Healthy vs OSCC,Saxena,Cutibacterium,-3.973071511026417,5.30892254459171e-09,***
+Healthy vs OSCC,PRJNA1203737,Pseudomonas,0.6876678891289553,0.18768425839952707,ns
+Healthy vs OSCC,PRJNA1203737,Escherichia-Shigella,0.32504007719057215,0.3637227464179259,ns
+Healthy vs OSCC,PRJNA1203737,Peptostreptococcus,0.5355989418772009,0.11049398577849705,ns
+Healthy vs OSCC,PRJNA1203737,Parvimonas,1.565191083548582,0.20887710713560803,ns
+Healthy vs OSCC,PRJNA1203737,Capnocytophaga,1.932472227817659,0.30435616573186886,ns
+Healthy vs OSCC,PRJNA1203737,Fusobacterium,0.22668681860522744,0.3313767679467591,ns
+Healthy vs OSCC,PRJNA1203737,Selenomonas,0.0,1.0,ns
+Healthy vs OSCC,PRJNA1203737,Prevotella,0.8448710217641106,0.3965295179294096,ns
+Healthy vs OSCC,PRJNA1203737,Myroides,0.0,1.0,ns
+Healthy vs OSCC,PRJNA1203737,Psychrobacter,0.0,1.0,ns
+Healthy vs OSCC,PRJNA1203737,Clostridia_UCG-014,0.4780700641375119,0.979262836753667,ns
+Healthy vs OSCC,PRJNA1203737,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC,PRJNA1203737,Streptococcus,-0.5777984411967424,0.7952032849430023,ns
+Healthy vs OSCC,PRJNA1203737,Staphylococcus,2.0491794933282064,1.0,ns
+Healthy vs OSCC,PRJNA1203737,Corynebacterium,-0.9230084115746664,0.6570205275524994,ns
+Healthy vs OSCC,PRJNA1203737,Actinomyces,-2.9794922131337986,0.008835492489124812,**
+Healthy vs OSCC,PRJNA1203737,Rothia,-1.983138082323555,0.009838575458240654,**
+Healthy vs OSCC,PRJNA1203737,Lautropia,-2.372353351032831,0.964559170497818,ns
+Healthy vs OSCC,PRJNA1203737,Actinobacillus,0.0,1.0,ns
+Healthy vs OSCC,PRJNA1203737,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC,Herreros 2023,Pseudomonas,4.734254548385739,0.5878318611237696,ns
+Healthy vs OSCC,Herreros 2023,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC,Herreros 2023,Peptostreptococcus,1.1538528742163703,0.08142006156725613,ns
+Healthy vs OSCC,Herreros 2023,Parvimonas,0.6951402326105001,0.5127549528450819,ns
+Healthy vs OSCC,Herreros 2023,Capnocytophaga,1.9801843301790767,0.12098326098309795,ns
+Healthy vs OSCC,Herreros 2023,Fusobacterium,0.8037281063529245,0.03276376857857748,*
+Healthy vs OSCC,Herreros 2023,Selenomonas,0.6820864734367056,0.8926068624525926,ns
+Healthy vs OSCC,Herreros 2023,Prevotella,0.0815825221005245,0.9105327022292903,ns
+Healthy vs OSCC,Herreros 2023,Myroides,0.0,1.0,ns
+Healthy vs OSCC,Herreros 2023,Psychrobacter,0.0,1.0,ns
+Healthy vs OSCC,Herreros 2023,Clostridia_UCG-014,0.0,1.0,ns
+Healthy vs OSCC,Herreros 2023,Lactococcus,-0.6976203317535541,0.7981771907267344,ns
+Healthy vs OSCC,Herreros 2023,Streptococcus,-1.6377747032508894,0.10089023838439064,ns
+Healthy vs OSCC,Herreros 2023,Staphylococcus,1.7832947803929087,0.0070662672991529,**
+Healthy vs OSCC,Herreros 2023,Corynebacterium,-0.7641234363853081,0.003918009690427353,**
+Healthy vs OSCC,Herreros 2023,Actinomyces,-2.14477310030312,0.036296793350188046,*
+Healthy vs OSCC,Herreros 2023,Rothia,-1.736838950186958,0.2206766236272787,ns
+Healthy vs OSCC,Herreros 2023,Lautropia,-4.5000362495473745,0.16857948344599616,ns
+Healthy vs OSCC,Herreros 2023,Actinobacillus,-5.503117258073879,0.289999784133659,ns
+Healthy vs OSCC,Herreros 2023,Cutibacterium,-3.859405628392103,0.00021282058911787892,***
+Healthy vs OSCC,Chen 2021,Pseudomonas,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Peptostreptococcus,2.8981617244142965,0.000352744645742024,***
+Healthy vs OSCC,Chen 2021,Parvimonas,1.3146278919591523,0.029269428415414196,*
+Healthy vs OSCC,Chen 2021,Capnocytophaga,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Fusobacterium,0.13670569981004108,0.7035004643759042,ns
+Healthy vs OSCC,Chen 2021,Selenomonas,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Prevotella,-0.7850506651049873,0.7307066536544438,ns
+Healthy vs OSCC,Chen 2021,Myroides,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Psychrobacter,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Clostridia_UCG-014,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Streptococcus,1.780597276820127,0.6225289253299742,ns
+Healthy vs OSCC,Chen 2021,Staphylococcus,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Corynebacterium,8.239234974026925,0.3355661102308558,ns
+Healthy vs OSCC,Chen 2021,Actinomyces,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Rothia,-0.9315261021258876,0.34667263458418707,ns
+Healthy vs OSCC,Chen 2021,Lautropia,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Actinobacillus,0.0,1.0,ns
+Healthy vs OSCC,Chen 2021,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Ju 2019,Treponema,0.8635977957307717,0.1130549644715051,ns
+Healthy vs OSCC+OPMD,Ju 2019,Solobacterium,2.035432516744448,0.002969183812907568,**
+Healthy vs OSCC+OPMD,Ju 2019,Alloprevotella,2.474784588678525,0.0013799718683047161,**
+Healthy vs OSCC+OPMD,Ju 2019,Fusobacterium,1.413967887905456,0.004486294917879001,**
+Healthy vs OSCC+OPMD,Ju 2019,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Ju 2019,Eikenella,1.1409129289729845,0.1475582575353059,ns
+Healthy vs OSCC+OPMD,Ju 2019,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Ju 2019,Capnocytophaga,0.8921465872816865,0.051850450838851786,ns
+Healthy vs OSCC+OPMD,Ju 2019,Peptostreptococcus,1.0237023884930552,0.0658526544307608,ns
+Healthy vs OSCC+OPMD,Ju 2019,Parvimonas,1.1779232804387836,0.03727741193891878,*
+Healthy vs OSCC+OPMD,Ju 2019,Streptococcus,0.5889237458391897,0.19767369926467948,ns
+Healthy vs OSCC+OPMD,Ju 2019,Corynebacterium,-0.37597138434847344,0.7644398034247176,ns
+Healthy vs OSCC+OPMD,Ju 2019,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Ju 2019,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Ju 2019,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Ju 2019,Actinobacillus,0.25027156557131675,0.6928093086884282,ns
+Healthy vs OSCC+OPMD,Ju 2019,Rothia,0.5363882357708334,0.12900657559538625,ns
+Healthy vs OSCC+OPMD,Ju 2019,Staphylococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Ju 2019,Lautropia,0.7723372583931234,0.05302419722963368,ns
+Healthy vs OSCC+OPMD,Ju 2019,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2019,Treponema,0.6204182020088898,0.12814889185858666,ns
+Healthy vs OSCC+OPMD,Li 2019,Solobacterium,0.36002401764445185,0.9577935541963224,ns
+Healthy vs OSCC+OPMD,Li 2019,Alloprevotella,0.10825336412840611,0.551000465090092,ns
+Healthy vs OSCC+OPMD,Li 2019,Fusobacterium,-0.3184805585749353,0.8235782682899337,ns
+Healthy vs OSCC+OPMD,Li 2019,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2019,Eikenella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2019,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2019,Capnocytophaga,0.2963684733951748,0.9192069032627447,ns
+Healthy vs OSCC+OPMD,Li 2019,Peptostreptococcus,0.3464030104174134,0.8346683239504076,ns
+Healthy vs OSCC+OPMD,Li 2019,Parvimonas,-0.020226654717132194,0.5216554405510713,ns
+Healthy vs OSCC+OPMD,Li 2019,Streptococcus,-0.00856924900239244,0.9529597058090238,ns
+Healthy vs OSCC+OPMD,Li 2019,Corynebacterium,-0.24264992495606386,0.7005552053647532,ns
+Healthy vs OSCC+OPMD,Li 2019,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2019,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2019,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2019,Actinobacillus,-0.9358978494738235,0.9579457805663087,ns
+Healthy vs OSCC+OPMD,Li 2019,Rothia,-0.15084901948021126,1.0,ns
+Healthy vs OSCC+OPMD,Li 2019,Staphylococcus,-5.307038636292245,0.6154346959697365,ns
+Healthy vs OSCC+OPMD,Li 2019,Lautropia,-0.9621262926905141,0.9622610938336834,ns
+Healthy vs OSCC+OPMD,Li 2019,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2021,Treponema,3.052112809101807,5.57086532722324e-05,***
+Healthy vs OSCC+OPMD,Li 2021,Solobacterium,0.7870364272388771,0.010937817746123438,*
+Healthy vs OSCC+OPMD,Li 2021,Alloprevotella,1.5355310010148024,0.00022140587406272916,***
+Healthy vs OSCC+OPMD,Li 2021,Fusobacterium,1.1608362705848885,0.0009099148295990147,***
+Healthy vs OSCC+OPMD,Li 2021,Escherichia-Shigella,-2.9529785235419044,0.09753755681332721,ns
+Healthy vs OSCC+OPMD,Li 2021,Eikenella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2021,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2021,Capnocytophaga,1.7618288301643703,0.0009099148295990147,***
+Healthy vs OSCC+OPMD,Li 2021,Peptostreptococcus,0.9760892015026,0.015691285062692153,*
+Healthy vs OSCC+OPMD,Li 2021,Parvimonas,1.0135379210453743,0.05108345781750263,ns
+Healthy vs OSCC+OPMD,Li 2021,Streptococcus,-1.0516403880391436,5.580046766430756e-05,***
+Healthy vs OSCC+OPMD,Li 2021,Corynebacterium,0.10133203011351387,0.9920998947123189,ns
+Healthy vs OSCC+OPMD,Li 2021,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2021,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2021,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2021,Actinobacillus,0.23334984950402546,0.3358557312264646,ns
+Healthy vs OSCC+OPMD,Li 2021,Rothia,-1.2906662810344331,0.0022166541058349695,**
+Healthy vs OSCC+OPMD,Li 2021,Staphylococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Li 2021,Lautropia,0.93872263308057,0.0020744663834453016,**
+Healthy vs OSCC+OPMD,Li 2021,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Yu 2020,Treponema,1.971026826478542,0.18145545479660052,ns
+Healthy vs OSCC+OPMD,Yu 2020,Solobacterium,-0.7685503202157408,0.24675520297101872,ns
+Healthy vs OSCC+OPMD,Yu 2020,Alloprevotella,4.123131256037497,0.001927360541092611,**
+Healthy vs OSCC+OPMD,Yu 2020,Fusobacterium,-0.6267131285008453,0.08931023958107309,ns
+Healthy vs OSCC+OPMD,Yu 2020,Escherichia-Shigella,3.872531399868818,0.17278211914239805,ns
+Healthy vs OSCC+OPMD,Yu 2020,Eikenella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Yu 2020,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Yu 2020,Capnocytophaga,-1.113869469340646,0.004397381201573047,**
+Healthy vs OSCC+OPMD,Yu 2020,Peptostreptococcus,-0.3726176659890161,0.22083498630756437,ns
+Healthy vs OSCC+OPMD,Yu 2020,Parvimonas,-1.1792777760993094,0.008897531522103597,**
+Healthy vs OSCC+OPMD,Yu 2020,Streptococcus,-0.3732716052893677,0.3175141012365129,ns
+Healthy vs OSCC+OPMD,Yu 2020,Corynebacterium,-0.9120237492596834,0.009463648235631672,**
+Healthy vs OSCC+OPMD,Yu 2020,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Yu 2020,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Yu 2020,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Yu 2020,Actinobacillus,0.5355654612942611,0.6646340136322981,ns
+Healthy vs OSCC+OPMD,Yu 2020,Rothia,-0.17195322249898967,0.5442659051085008,ns
+Healthy vs OSCC+OPMD,Yu 2020,Staphylococcus,-1.6474677590143736,0.009216826233253997,**
+Healthy vs OSCC+OPMD,Yu 2020,Lautropia,-0.4096816474339447,0.04237382934828735,*
+Healthy vs OSCC+OPMD,Yu 2020,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Treponema,13.273321865117113,0.3710163230789385,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Solobacterium,8.99263934446705,0.7373156772164182,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Alloprevotella,12.713471530770692,0.30011934572744103,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Fusobacterium,11.423128732170937,0.5718690505787971,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Escherichia-Shigella,13.054596651171723,0.30011934572744103,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Eikenella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Capnocytophaga,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Peptostreptococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Parvimonas,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Streptococcus,12.82606303083807,0.7373156772164182,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Corynebacterium,12.791742100465958,0.4586135419373286,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Lactococcus,14.98766035336556,0.11911803112928518,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Actinobacillus,8.738995033605244,0.7373156772164182,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Rothia,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Staphylococcus,12.433172612977648,0.30011934572744103,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Lautropia,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (1),Cutibacterium,9.593693929922479,0.5718690505787971,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Treponema,0.6731904433390967,0.30800220862614813,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Solobacterium,0.3381655583334433,0.47551378408613454,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Alloprevotella,-0.8936301375815753,0.009029681643712626,**
+Healthy vs OSCC+OPMD,Wang 2020 (2),Fusobacterium,-0.25800693741071534,0.40149908564591474,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Escherichia-Shigella,-8.641923687988331,0.1679384709880123,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Eikenella,1.3511276085405644,0.09746364473876708,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Woesearchaeales,14.609698181084001,0.5017419462882124,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Capnocytophaga,0.7915704416780193,0.07510509408003216,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Peptostreptococcus,0.3439163836055692,0.5407668490874259,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Parvimonas,0.3436304470588085,0.5765755663470338,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Streptococcus,0.22653516842753457,0.1425946290385368,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Corynebacterium,0.08399120375453374,0.3426981650504606,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Lactococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Actinobacillus,-0.2731115037551516,0.6672781485416793,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Rothia,0.3504465843136877,0.16520077791998178,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Staphylococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Lautropia,-0.33261157601597446,0.9312663531319882,ns
+Healthy vs OSCC+OPMD,Wang 2020 (2),Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Treponema,-2.87773539545221,0.25883077480566863,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Solobacterium,1.3416533194393263,0.24293368547522887,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Alloprevotella,-0.6124002493643399,0.5399292844200788,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Fusobacterium,0.05510366730463037,0.7678987678987679,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Eikenella,-1.1459236195757265,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Capnocytophaga,0.15715961376285187,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Peptostreptococcus,-0.210751214795769,0.7586259700183042,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Parvimonas,-0.9713171976636169,0.9509951577987831,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Streptococcus,0.32783501639730567,0.6786546786546787,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Corynebacterium,1.6193976452891912,0.24420205672596695,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Actinobacillus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Rothia,1.7583506394584405,0.12920412920412921,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Staphylococcus,-2.3694283947210666,0.12904130509946812,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Lautropia,-5.598867351007666,0.38731560150400535,ns
+Healthy vs OSCC+OPMD,Herreros 2021,Cutibacterium,-2.80648493152127,0.15148610032214072,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Treponema,0.5415956995880209,0.029475133238281385,*
+Healthy vs OSCC+OPMD,PRJDB12280,Solobacterium,-1.1559707026269772,0.018179413591454936,*
+Healthy vs OSCC+OPMD,PRJDB12280,Alloprevotella,0.7493972955885004,0.0006407345025617199,***
+Healthy vs OSCC+OPMD,PRJDB12280,Fusobacterium,0.3409345493742766,0.032307082876000495,*
+Healthy vs OSCC+OPMD,PRJDB12280,Escherichia-Shigella,-1.2806269168484499,0.5251074711229649,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Eikenella,0.5836369708327332,0.16781963589782867,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Capnocytophaga,0.0007467615657633638,0.11228953921248513,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Peptostreptococcus,-1.0728986037014951,0.006155056853049476,**
+Healthy vs OSCC+OPMD,PRJDB12280,Parvimonas,0.040814868162224856,0.0613723425828804,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Streptococcus,-0.26779398417285905,0.8368039720834282,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Corynebacterium,0.09912161582605096,0.1028058367054598,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Lactococcus,-8.187796235733783,0.03120821499879402,*
+Healthy vs OSCC+OPMD,PRJDB12280,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Actinobacillus,-0.3270327224130731,0.08878146357645986,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Rothia,0.16047805449414435,0.6946852316931341,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Staphylococcus,-8.108239387021891,0.12235003094676386,ns
+Healthy vs OSCC+OPMD,PRJDB12280,Lautropia,0.7264451657326199,0.010529721908095084,*
+Healthy vs OSCC+OPMD,PRJDB12280,Cutibacterium,-4.244855256178622,0.16721192113057193,ns
+Healthy vs OSCC+OPMD,Zhang,Treponema,2.094433707457952,0.08385840627723988,ns
+Healthy vs OSCC+OPMD,Zhang,Solobacterium,1.598137410861488,0.15602085232237933,ns
+Healthy vs OSCC+OPMD,Zhang,Alloprevotella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhang,Fusobacterium,1.7504895720262004,3.5601853563433155e-07,***
+Healthy vs OSCC+OPMD,Zhang,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhang,Eikenella,4.255213154099541,0.0024561692421023996,**
+Healthy vs OSCC+OPMD,Zhang,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhang,Capnocytophaga,1.041094687950537,0.03489522303303364,*
+Healthy vs OSCC+OPMD,Zhang,Peptostreptococcus,2.254858286670709,0.0014956674180954357,**
+Healthy vs OSCC+OPMD,Zhang,Parvimonas,1.7566840439681548,0.008670188868425754,**
+Healthy vs OSCC+OPMD,Zhang,Streptococcus,-0.9909518600994336,3.1062064402383136e-06,***
+Healthy vs OSCC+OPMD,Zhang,Corynebacterium,-2.046314556050724,0.009334608249061902,**
+Healthy vs OSCC+OPMD,Zhang,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhang,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhang,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhang,Actinobacillus,-0.9797470180319262,0.7297046800280567,ns
+Healthy vs OSCC+OPMD,Zhang,Rothia,-1.8700491151526566,3.0374060731369428e-05,***
+Healthy vs OSCC+OPMD,Zhang,Staphylococcus,2.120206922952017,0.7545791437005187,ns
+Healthy vs OSCC+OPMD,Zhang,Lautropia,-1.6466380752526266,0.014716285874293652,*
+Healthy vs OSCC+OPMD,Zhang,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Perera,Treponema,3.5124308542558325,0.15370652067413998,ns
+Healthy vs OSCC+OPMD,Perera,Solobacterium,3.2159617475833913,0.060296400200726415,ns
+Healthy vs OSCC+OPMD,Perera,Alloprevotella,0.8634783505985187,0.9506544905859016,ns
+Healthy vs OSCC+OPMD,Perera,Fusobacterium,1.9834404642554324,0.5619977361262252,ns
+Healthy vs OSCC+OPMD,Perera,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Perera,Eikenella,2.3638627359737208,0.39924493892238655,ns
+Healthy vs OSCC+OPMD,Perera,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Perera,Capnocytophaga,3.0048594809509077,0.001406289074169857,**
+Healthy vs OSCC+OPMD,Perera,Peptostreptococcus,0.147072472607662,0.7104070866820188,ns
+Healthy vs OSCC+OPMD,Perera,Parvimonas,0.6745057850183099,0.0595428119289674,ns
+Healthy vs OSCC+OPMD,Perera,Streptococcus,-0.21529191179268545,0.3893521340703039,ns
+Healthy vs OSCC+OPMD,Perera,Corynebacterium,-5.3657179333772,0.00036427315943421895,***
+Healthy vs OSCC+OPMD,Perera,Lactococcus,-8.945767493359378,0.17810193083153913,ns
+Healthy vs OSCC+OPMD,Perera,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Perera,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Perera,Actinobacillus,-4.279709559673671,0.04016504981515856,*
+Healthy vs OSCC+OPMD,Perera,Rothia,-1.187788187045958,0.08657198551079809,ns
+Healthy vs OSCC+OPMD,Perera,Staphylococcus,-8.342255672140434,5.517005352438375e-05,***
+Healthy vs OSCC+OPMD,Perera,Lautropia,-2.9242558077533207,0.028873842090736353,*
+Healthy vs OSCC+OPMD,Perera,Cutibacterium,-9.67133115779808,0.00011984917134359017,***
+Healthy vs OSCC+OPMD,Srivastava,Treponema,-0.4548574891738905,0.20824007180231374,ns
+Healthy vs OSCC+OPMD,Srivastava,Solobacterium,1.36999906190527,0.11338204787968899,ns
+Healthy vs OSCC+OPMD,Srivastava,Alloprevotella,0.9232965693259549,0.03851496043112118,*
+Healthy vs OSCC+OPMD,Srivastava,Fusobacterium,1.521063105993975,0.0016252575462520652,**
+Healthy vs OSCC+OPMD,Srivastava,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Srivastava,Eikenella,3.2822625002972963,5.191376971785497e-06,***
+Healthy vs OSCC+OPMD,Srivastava,Woesearchaeales,-0.33297383935104863,0.8181494613881999,ns
+Healthy vs OSCC+OPMD,Srivastava,Capnocytophaga,2.1470000288485385,0.0010140986852160438,**
+Healthy vs OSCC+OPMD,Srivastava,Peptostreptococcus,0.8802135917838622,0.11985556595924766,ns
+Healthy vs OSCC+OPMD,Srivastava,Parvimonas,2.0767930392671126,0.04530619386193143,*
+Healthy vs OSCC+OPMD,Srivastava,Streptococcus,-0.14730806198503557,0.7352681529274933,ns
+Healthy vs OSCC+OPMD,Srivastava,Corynebacterium,-2.8015647587676757,6.42982843483578e-05,***
+Healthy vs OSCC+OPMD,Srivastava,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Srivastava,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Srivastava,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Srivastava,Actinobacillus,0.10506287325796758,0.39414872806743595,ns
+Healthy vs OSCC+OPMD,Srivastava,Rothia,-0.23447789824128995,0.01436384760113641,*
+Healthy vs OSCC+OPMD,Srivastava,Staphylococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Srivastava,Lautropia,2.762286476430528,0.7148519462688206,ns
+Healthy vs OSCC+OPMD,Srivastava,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Treponema,3.3688223545571927,0.016096005901238077,*
+Healthy vs OSCC+OPMD,Al-Hebshi,Solobacterium,3.3287541740347764,0.1024271672267834,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Alloprevotella,1.1978630770070076,0.038333033280458916,*
+Healthy vs OSCC+OPMD,Al-Hebshi,Fusobacterium,1.9118130372605986,0.0013095055882573212,**
+Healthy vs OSCC+OPMD,Al-Hebshi,Escherichia-Shigella,12.71452383921322,0.08063104372594639,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Eikenella,1.966551369598138,0.022869951699764492,*
+Healthy vs OSCC+OPMD,Al-Hebshi,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Capnocytophaga,0.7104679026377507,0.39047858543850755,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Peptostreptococcus,4.942412863492488,1.420640057823867e-05,***
+Healthy vs OSCC+OPMD,Al-Hebshi,Parvimonas,3.434242197935025,0.00026291148962530515,***
+Healthy vs OSCC+OPMD,Al-Hebshi,Streptococcus,-0.7862961711740128,0.00904539678500551,**
+Healthy vs OSCC+OPMD,Al-Hebshi,Corynebacterium,-2.132609128345668,0.469408921282373,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Lactococcus,5.668901227481575,0.9378858817772837,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Actinobacillus,-2.3389525361300465,0.9493598113021914,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Rothia,-2.385269678998497,0.00024130189460035115,***
+Healthy vs OSCC+OPMD,Al-Hebshi,Staphylococcus,1.4846848879184864,0.04446394177323627,*
+Healthy vs OSCC+OPMD,Al-Hebshi,Lautropia,-2.3058837355801076,0.17771593574477507,ns
+Healthy vs OSCC+OPMD,Al-Hebshi,Cutibacterium,-2.4178779597793203,0.8241828625287054,ns
+Healthy vs OSCC+OPMD,Zhou,Treponema,-0.16676302696604794,0.9098477250004037,ns
+Healthy vs OSCC+OPMD,Zhou,Solobacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhou,Alloprevotella,-0.0506556581901832,0.6743098478661261,ns
+Healthy vs OSCC+OPMD,Zhou,Fusobacterium,0.29635516057149514,0.4365932535749367,ns
+Healthy vs OSCC+OPMD,Zhou,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhou,Eikenella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhou,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhou,Capnocytophaga,-0.34222932202691186,0.9813799963206608,ns
+Healthy vs OSCC+OPMD,Zhou,Peptostreptococcus,0.20285913696552466,0.74360775163358,ns
+Healthy vs OSCC+OPMD,Zhou,Parvimonas,0.1849788838634976,0.4293679471738956,ns
+Healthy vs OSCC+OPMD,Zhou,Streptococcus,-0.782726245818522,0.012516138493417128,*
+Healthy vs OSCC+OPMD,Zhou,Corynebacterium,1.5498038425386824,0.595358723281384,ns
+Healthy vs OSCC+OPMD,Zhou,Lactococcus,0.3878986193437986,0.32312147568038485,ns
+Healthy vs OSCC+OPMD,Zhou,Myroides,0.6521015035976274,0.38084353862030573,ns
+Healthy vs OSCC+OPMD,Zhou,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhou,Actinobacillus,0.9884306065784584,1.0,ns
+Healthy vs OSCC+OPMD,Zhou,Rothia,0.29455843664329945,0.24298269377284154,ns
+Healthy vs OSCC+OPMD,Zhou,Staphylococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Zhou,Lautropia,-0.19854564302064426,0.3172371971969814,ns
+Healthy vs OSCC+OPMD,Zhou,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Saxena,Treponema,0.0032182469081833173,0.24552498687500524,ns
+Healthy vs OSCC+OPMD,Saxena,Solobacterium,2.801594602230562,2.73971183458593e-09,***
+Healthy vs OSCC+OPMD,Saxena,Alloprevotella,1.4308337300515364,0.023388170718779182,*
+Healthy vs OSCC+OPMD,Saxena,Fusobacterium,1.2527667354219516,0.06560621707695682,ns
+Healthy vs OSCC+OPMD,Saxena,Escherichia-Shigella,3.461113479638784,6.1807282664655896e-09,***
+Healthy vs OSCC+OPMD,Saxena,Eikenella,3.0597378704939775,9.587385624226887e-10,***
+Healthy vs OSCC+OPMD,Saxena,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Saxena,Capnocytophaga,2.338387077244969,1.5678071930079395e-08,***
+Healthy vs OSCC+OPMD,Saxena,Peptostreptococcus,0.8463213042381454,0.010145837035216572,*
+Healthy vs OSCC+OPMD,Saxena,Parvimonas,1.1132370242988745,0.023113396147393928,*
+Healthy vs OSCC+OPMD,Saxena,Streptococcus,-0.5984116294234949,0.0013488124264374435,**
+Healthy vs OSCC+OPMD,Saxena,Corynebacterium,-1.5862698275692273,2.7101797411862497e-05,***
+Healthy vs OSCC+OPMD,Saxena,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Saxena,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Saxena,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Saxena,Actinobacillus,-0.9982034138761371,2.2184361425180907e-07,***
+Healthy vs OSCC+OPMD,Saxena,Rothia,-0.37241229242601953,0.02774726165102666,*
+Healthy vs OSCC+OPMD,Saxena,Staphylococcus,-4.320732945380604,5.099842307012337e-06,***
+Healthy vs OSCC+OPMD,Saxena,Lautropia,-1.6963922894273784,1.5427640491330367e-07,***
+Healthy vs OSCC+OPMD,Saxena,Cutibacterium,-3.973071511026417,5.30892254459171e-09,***
+Healthy vs OSCC+OPMD,PRJNA1203737,Treponema,2.498387269955494,0.4109020783138079,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Solobacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Alloprevotella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Fusobacterium,0.22668681860522744,0.3313767679467591,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Escherichia-Shigella,0.32504007719057215,0.3637227464179259,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Eikenella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Woesearchaeales,1.8382853650696196,1.0,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Capnocytophaga,1.932472227817659,0.30435616573186886,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Peptostreptococcus,0.5355989418772009,0.11049398577849705,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Parvimonas,1.565191083548582,0.20887710713560803,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Streptococcus,-0.5777984411967424,0.7952032849430023,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Corynebacterium,-0.9230084115746664,0.6570205275524994,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Actinobacillus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Rothia,-1.983138082323555,0.009838575458240654,**
+Healthy vs OSCC+OPMD,PRJNA1203737,Staphylococcus,2.0491794933282064,1.0,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Lautropia,-2.372353351032831,0.964559170497818,ns
+Healthy vs OSCC+OPMD,PRJNA1203737,Cutibacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Treponema,-0.4676910938329245,0.30965087194557317,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Solobacterium,3.4221004399478248,0.005879777458253938,**
+Healthy vs OSCC+OPMD,Herreros 2023,Alloprevotella,0.8793087020614803,0.8513464858072287,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Fusobacterium,0.2771575714082797,0.4536024488894459,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Eikenella,0.040910397581210914,0.21994244060515022,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Capnocytophaga,1.3984625704669102,0.6563416134401538,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Peptostreptococcus,0.668809180863492,0.3408648506266134,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Parvimonas,0.24332078934434462,0.8500811686658949,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Streptococcus,0.5805019112484098,0.6563416134401538,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Corynebacterium,-1.7219197287371037,0.0008392649412665259,***
+Healthy vs OSCC+OPMD,Herreros 2023,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Actinobacillus,-3.5104985624600356,0.927420775120203,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Rothia,2.135431073144185,0.266799859189931,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Staphylococcus,0.7418728481499017,0.0032853095056432683,**
+Healthy vs OSCC+OPMD,Herreros 2023,Lautropia,-2.161024186504112,0.5981254984750692,ns
+Healthy vs OSCC+OPMD,Herreros 2023,Cutibacterium,-3.0303094599020004,0.0006294469898260215,***
+Healthy vs OSCC+OPMD,Chen 2021,Treponema,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Solobacterium,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Alloprevotella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Fusobacterium,0.07247256709789307,0.7197970349045422,ns
+Healthy vs OSCC+OPMD,Chen 2021,Escherichia-Shigella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Eikenella,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Woesearchaeales,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Capnocytophaga,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Peptostreptococcus,2.404997546777922,0.006490885181218452,**
+Healthy vs OSCC+OPMD,Chen 2021,Parvimonas,1.1292133049551554,0.21027031238384486,ns
+Healthy vs OSCC+OPMD,Chen 2021,Streptococcus,1.1608333079052706,0.9948148417217374,ns
+Healthy vs OSCC+OPMD,Chen 2021,Corynebacterium,7.747770423123314,0.29462542084749965,ns
+Healthy vs OSCC+OPMD,Chen 2021,Lactococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Myroides,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Burkholderia-Caballeronia-Parabu...,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Actinobacillus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Rothia,-0.13109289531874058,0.5757775251976351,ns
+Healthy vs OSCC+OPMD,Chen 2021,Staphylococcus,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Lautropia,0.0,1.0,ns
+Healthy vs OSCC+OPMD,Chen 2021,Cutibacterium,0.0,1.0,ns
+OPMD vs OSCC,Herreros 2023,Pseudomonas,13.925267123145751,0.026414242893932273,*
+OPMD vs OSCC,Herreros 2023,Reyranella,0.0,1.0,ns
+OPMD vs OSCC,Herreros 2023,Peptostreptococcus,1.090065381011065,0.07168969089575265,ns
+OPMD vs OSCC,Herreros 2023,Aggregatibacter,2.3309198378135063,0.42317304584598214,ns
+OPMD vs OSCC,Herreros 2023,Selenomonas,1.8182722604916828,0.044563029736297215,*
+OPMD vs OSCC,Herreros 2023,Capnocytophaga,1.3818115218281994,0.04110630826596563,*
+OPMD vs OSCC,Herreros 2023,Fusobacterium,1.210592078394809,0.0015279162216223405,**
+OPMD vs OSCC,Herreros 2023,Campylobacter,0.8788687789474402,0.22039680493084368,ns
+OPMD vs OSCC,Herreros 2023,Neisseria,0.5903437450384864,0.6829130729078965,ns
+OPMD vs OSCC,Herreros 2023,Bacillus,0.0,1.0,ns
+OPMD vs OSCC,Herreros 2023,Granulicatella,0.0,1.0,ns
+OPMD vs OSCC,Herreros 2023,Lactococcus,0.0,1.0,ns
+OPMD vs OSCC,Herreros 2023,Sphingomonas,-3.844939682541379,0.7161050312949553,ns
+OPMD vs OSCC,Herreros 2023,Leptotrichia,0.19902030786506217,0.14682215209561691,ns
+OPMD vs OSCC,Herreros 2023,Haemophilus,-0.8445164121777621,0.2907659523151037,ns
+OPMD vs OSCC,Herreros 2023,Candidatus_Omnitrophus,-1.5076652211427992,0.03519173401898877,*
+OPMD vs OSCC,Herreros 2023,Prevotella,-0.5094244427203435,0.43850233266267513,ns
+OPMD vs OSCC,Herreros 2023,Veillonella,-0.757718420257467,0.0152209696289878,*
+OPMD vs OSCC,Herreros 2023,Actinomyces,-3.2875844868684703,0.008770561133062904,**
+OPMD vs OSCC,Herreros 2023,Rothia,-4.719154141703038,1.355949405556139e-05,***
+OPMD vs OSCC,Chen 2021,Pseudomonas,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Reyranella,9.52727472367676,0.12469189525612971,ns
+OPMD vs OSCC,Chen 2021,Peptostreptococcus,1.5640254351660008,0.004821427242880109,**
+OPMD vs OSCC,Chen 2021,Aggregatibacter,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Selenomonas,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Capnocytophaga,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Fusobacterium,0.15125734522656206,0.7631425137123233,ns
+OPMD vs OSCC,Chen 2021,Campylobacter,0.4483135470835482,0.3184891280533714,ns
+OPMD vs OSCC,Chen 2021,Neisseria,0.08770061812871714,0.3665781526090425,ns
+OPMD vs OSCC,Chen 2021,Bacillus,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Granulicatella,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Lactococcus,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Sphingomonas,3.402177489829427,0.9129492752817535,ns
+OPMD vs OSCC,Chen 2021,Leptotrichia,-0.9577136577432688,0.051771763218622105,ns
+OPMD vs OSCC,Chen 2021,Haemophilus,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Candidatus_Omnitrophus,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Prevotella,-1.3748335482212979,0.7602256776915287,ns
+OPMD vs OSCC,Chen 2021,Veillonella,-1.2143670992367934,0.811102985753321,ns
+OPMD vs OSCC,Chen 2021,Actinomyces,0.0,1.0,ns
+OPMD vs OSCC,Chen 2021,Rothia,-1.4303605418218732,0.28333633208720976,ns
